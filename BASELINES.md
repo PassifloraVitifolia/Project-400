@@ -35,6 +35,13 @@ If the number is outside the tolerance, the gap is investigated (protocol differ
 - Change one part at a time relative to the naive baseline (one-factor-at-a-time); do not run every combination.
 - Mark in result tables which parts are the method's own and which are naive defaults.
 
-## 6. Where things go
+## 6. Literature anchors
+- Every B step names its **literature anchor** in `ROADMAP.md`: the published comparison we reproduce or extend, what that paper found, and what we add.
+- Every component (score, aggregation rule, split rule, metric, competitor) comes from a paper and is cited.
+- Anything that does not come from a paper is marked **own variant** in the notebook, the results table and `FINDINGS.md`, and is only added on top of a published base.
+- Results taken from another setting (e.g. a model-ensemble finding applied to images in a cluster) are stated as our inference, not as the paper's result.
+- Preprints and workshop papers are cited as such; claims not verified in the full text are checked before citing.
+
+## 7. Where things go
 - Code: `methods/` (VLMs, prompts), `scores/` (confidence scores), `eval/metrics.py` (metrics), `data/` (loaders and splits).
 - One notebook per baseline or analysis step; numbers go to `results/*.csv`; observations go to `FINDINGS.md`.

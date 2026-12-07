@@ -449,3 +449,723 @@ easy,4,tennis court,public service,False
 easy,4,terrace,agriculture,False
 easy,4,thermal power station,industrial,True
 easy,4,wetland,water,False
+hard,5,airplane,transportation,False
+hard,5,airport,transportation,False
+hard,5,baseball diamond,public service,False
+hard,5,basketball court,public service,False
+hard,5,beach,water,False
+hard,5,bridge,transportation,False
+hard,5,chaparral,unutilized,False
+hard,5,church,public service,False
+hard,5,circular farmland,agriculture,False
+hard,5,cloud,cloud,False
+hard,5,commercial area,commercial,False
+hard,5,dense residential,residential,True
+hard,5,desert,unutilized,False
+hard,5,forest,agriculture,False
+hard,5,freeway,transportation,False
+hard,5,golf course,public service,False
+hard,5,ground track field,public service,False
+hard,5,harbor,transportation,False
+hard,5,industrial area,industrial,False
+hard,5,intersection,transportation,False
+hard,5,island,water,False
+hard,5,lake,water,True
+hard,5,meadow,agriculture,False
+hard,5,medium residential,residential,False
+hard,5,mobile home park,residential,True
+hard,5,mountain,unutilized,False
+hard,5,overpass,transportation,True
+hard,5,palace,public service,True
+hard,5,parking lot,transportation,True
+hard,5,railway,transportation,False
+hard,5,railway station,transportation,False
+hard,5,rectangular farmland,agriculture,False
+hard,5,river,water,False
+hard,5,roundabout,transportation,False
+hard,5,runway,transportation,False
+hard,5,sea ice,unutilized,True
+hard,5,ship,transportation,False
+hard,5,snowberg,unutilized,False
+hard,5,sparse residential,residential,False
+hard,5,stadium,public service,False
+hard,5,storage tank,industrial,False
+hard,5,tennis court,public service,False
+hard,5,terrace,agriculture,True
+hard,5,thermal power station,industrial,True
+hard,5,wetland,water,True
+easy,5,airplane,transportation,False
+easy,5,airport,transportation,False
+easy,5,baseball diamond,public service,False
+easy,5,basketball court,public service,False
+easy,5,beach,water,True
+easy,5,bridge,transportation,False
+easy,5,chaparral,unutilized,True
+easy,5,church,public service,False
+easy,5,circular farmland,agriculture,False
+easy,5,cloud,cloud,False
+easy,5,commercial area,commercial,False
+easy,5,dense residential,residential,False
+easy,5,desert,unutilized,True
+easy,5,forest,agriculture,False
+easy,5,freeway,transportation,False
+easy,5,golf course,public service,False
+easy,5,ground track field,public service,False
+easy,5,harbor,transportation,False
+easy,5,industrial area,industrial,False
+easy,5,intersection,transportation,False
+easy,5,island,water,True
+easy,5,lake,water,True
+easy,5,meadow,agriculture,False
+easy,5,medium residential,residential,False
+easy,5,mobile home park,residential,False
+easy,5,mountain,unutilized,True
+easy,5,overpass,transportation,False
+easy,5,palace,public service,False
+easy,5,parking lot,transportation,False
+easy,5,railway,transportation,False
+easy,5,railway station,transportation,False
+easy,5,rectangular farmland,agriculture,False
+easy,5,river,water,True
+easy,5,roundabout,transportation,False
+easy,5,runway,transportation,False
+easy,5,sea ice,unutilized,True
+easy,5,ship,transportation,False
+easy,5,snowberg,unutilized,True
+easy,5,sparse residential,residential,False
+easy,5,stadium,public service,False
+easy,5,storage tank,industrial,False
+easy,5,tennis court,public service,False
+easy,5,terrace,agriculture,False
+easy,5,thermal power station,industrial,False
+easy,5,wetland,water,True
+hard,6,airplane,transportation,False
+hard,6,airport,transportation,False
+hard,6,baseball diamond,public service,False
+hard,6,basketball court,public service,False
+hard,6,beach,water,False
+hard,6,bridge,transportation,False
+hard,6,chaparral,unutilized,False
+hard,6,church,public service,True
+hard,6,circular farmland,agriculture,False
+hard,6,cloud,cloud,False
+hard,6,commercial area,commercial,False
+hard,6,dense residential,residential,True
+hard,6,desert,unutilized,False
+hard,6,forest,agriculture,False
+hard,6,freeway,transportation,True
+hard,6,golf course,public service,True
+hard,6,ground track field,public service,False
+hard,6,harbor,transportation,False
+hard,6,industrial area,industrial,False
+hard,6,intersection,transportation,True
+hard,6,island,water,False
+hard,6,lake,water,False
+hard,6,meadow,agriculture,True
+hard,6,medium residential,residential,False
+hard,6,mobile home park,residential,False
+hard,6,mountain,unutilized,False
+hard,6,overpass,transportation,False
+hard,6,palace,public service,False
+hard,6,parking lot,transportation,False
+hard,6,railway,transportation,False
+hard,6,railway station,transportation,False
+hard,6,rectangular farmland,agriculture,False
+hard,6,river,water,False
+hard,6,roundabout,transportation,False
+hard,6,runway,transportation,True
+hard,6,sea ice,unutilized,False
+hard,6,ship,transportation,False
+hard,6,snowberg,unutilized,False
+hard,6,sparse residential,residential,True
+hard,6,stadium,public service,True
+hard,6,storage tank,industrial,False
+hard,6,tennis court,public service,True
+hard,6,terrace,agriculture,False
+hard,6,thermal power station,industrial,False
+hard,6,wetland,water,False
+easy,6,airplane,transportation,False
+easy,6,airport,transportation,False
+easy,6,baseball diamond,public service,False
+easy,6,basketball court,public service,False
+easy,6,beach,water,False
+easy,6,bridge,transportation,False
+easy,6,chaparral,unutilized,False
+easy,6,church,public service,False
+easy,6,circular farmland,agriculture,True
+easy,6,cloud,cloud,False
+easy,6,commercial area,commercial,True
+easy,6,dense residential,residential,True
+easy,6,desert,unutilized,False
+easy,6,forest,agriculture,True
+easy,6,freeway,transportation,False
+easy,6,golf course,public service,False
+easy,6,ground track field,public service,False
+easy,6,harbor,transportation,False
+easy,6,industrial area,industrial,False
+easy,6,intersection,transportation,False
+easy,6,island,water,False
+easy,6,lake,water,False
+easy,6,meadow,agriculture,True
+easy,6,medium residential,residential,True
+easy,6,mobile home park,residential,True
+easy,6,mountain,unutilized,False
+easy,6,overpass,transportation,False
+easy,6,palace,public service,False
+easy,6,parking lot,transportation,False
+easy,6,railway,transportation,False
+easy,6,railway station,transportation,False
+easy,6,rectangular farmland,agriculture,True
+easy,6,river,water,False
+easy,6,roundabout,transportation,False
+easy,6,runway,transportation,False
+easy,6,sea ice,unutilized,False
+easy,6,ship,transportation,False
+easy,6,snowberg,unutilized,False
+easy,6,sparse residential,residential,True
+easy,6,stadium,public service,False
+easy,6,storage tank,industrial,False
+easy,6,tennis court,public service,False
+easy,6,terrace,agriculture,True
+easy,6,thermal power station,industrial,False
+easy,6,wetland,water,False
+hard,7,airplane,transportation,False
+hard,7,airport,transportation,False
+hard,7,baseball diamond,public service,False
+hard,7,basketball court,public service,False
+hard,7,beach,water,False
+hard,7,bridge,transportation,False
+hard,7,chaparral,unutilized,False
+hard,7,church,public service,False
+hard,7,circular farmland,agriculture,False
+hard,7,cloud,cloud,False
+hard,7,commercial area,commercial,False
+hard,7,dense residential,residential,True
+hard,7,desert,unutilized,False
+hard,7,forest,agriculture,False
+hard,7,freeway,transportation,True
+hard,7,golf course,public service,True
+hard,7,ground track field,public service,True
+hard,7,harbor,transportation,False
+hard,7,industrial area,industrial,False
+hard,7,intersection,transportation,False
+hard,7,island,water,False
+hard,7,lake,water,True
+hard,7,meadow,agriculture,False
+hard,7,medium residential,residential,False
+hard,7,mobile home park,residential,True
+hard,7,mountain,unutilized,False
+hard,7,overpass,transportation,False
+hard,7,palace,public service,False
+hard,7,parking lot,transportation,False
+hard,7,railway,transportation,False
+hard,7,railway station,transportation,False
+hard,7,rectangular farmland,agriculture,True
+hard,7,river,water,False
+hard,7,roundabout,transportation,False
+hard,7,runway,transportation,False
+hard,7,sea ice,unutilized,False
+hard,7,ship,transportation,False
+hard,7,snowberg,unutilized,True
+hard,7,sparse residential,residential,False
+hard,7,stadium,public service,False
+hard,7,storage tank,industrial,False
+hard,7,tennis court,public service,False
+hard,7,terrace,agriculture,True
+hard,7,thermal power station,industrial,True
+hard,7,wetland,water,False
+easy,7,airplane,transportation,False
+easy,7,airport,transportation,False
+easy,7,baseball diamond,public service,False
+easy,7,basketball court,public service,False
+easy,7,beach,water,True
+easy,7,bridge,transportation,False
+easy,7,chaparral,unutilized,False
+easy,7,church,public service,False
+easy,7,circular farmland,agriculture,False
+easy,7,cloud,cloud,False
+easy,7,commercial area,commercial,True
+easy,7,dense residential,residential,True
+easy,7,desert,unutilized,False
+easy,7,forest,agriculture,False
+easy,7,freeway,transportation,False
+easy,7,golf course,public service,False
+easy,7,ground track field,public service,False
+easy,7,harbor,transportation,False
+easy,7,industrial area,industrial,False
+easy,7,intersection,transportation,False
+easy,7,island,water,True
+easy,7,lake,water,True
+easy,7,meadow,agriculture,False
+easy,7,medium residential,residential,True
+easy,7,mobile home park,residential,True
+easy,7,mountain,unutilized,False
+easy,7,overpass,transportation,False
+easy,7,palace,public service,False
+easy,7,parking lot,transportation,False
+easy,7,railway,transportation,False
+easy,7,railway station,transportation,False
+easy,7,rectangular farmland,agriculture,False
+easy,7,river,water,True
+easy,7,roundabout,transportation,False
+easy,7,runway,transportation,False
+easy,7,sea ice,unutilized,False
+easy,7,ship,transportation,False
+easy,7,snowberg,unutilized,False
+easy,7,sparse residential,residential,True
+easy,7,stadium,public service,False
+easy,7,storage tank,industrial,False
+easy,7,tennis court,public service,False
+easy,7,terrace,agriculture,False
+easy,7,thermal power station,industrial,False
+easy,7,wetland,water,True
+hard,8,airplane,transportation,False
+hard,8,airport,transportation,False
+hard,8,baseball diamond,public service,False
+hard,8,basketball court,public service,True
+hard,8,beach,water,False
+hard,8,bridge,transportation,False
+hard,8,chaparral,unutilized,False
+hard,8,church,public service,False
+hard,8,circular farmland,agriculture,False
+hard,8,cloud,cloud,False
+hard,8,commercial area,commercial,False
+hard,8,dense residential,residential,False
+hard,8,desert,unutilized,False
+hard,8,forest,agriculture,False
+hard,8,freeway,transportation,False
+hard,8,golf course,public service,False
+hard,8,ground track field,public service,False
+hard,8,harbor,transportation,True
+hard,8,industrial area,industrial,False
+hard,8,intersection,transportation,True
+hard,8,island,water,True
+hard,8,lake,water,True
+hard,8,meadow,agriculture,False
+hard,8,medium residential,residential,False
+hard,8,mobile home park,residential,False
+hard,8,mountain,unutilized,False
+hard,8,overpass,transportation,True
+hard,8,palace,public service,False
+hard,8,parking lot,transportation,False
+hard,8,railway,transportation,False
+hard,8,railway station,transportation,False
+hard,8,rectangular farmland,agriculture,True
+hard,8,river,water,False
+hard,8,roundabout,transportation,True
+hard,8,runway,transportation,False
+hard,8,sea ice,unutilized,False
+hard,8,ship,transportation,False
+hard,8,snowberg,unutilized,False
+hard,8,sparse residential,residential,True
+hard,8,stadium,public service,False
+hard,8,storage tank,industrial,False
+hard,8,tennis court,public service,False
+hard,8,terrace,agriculture,False
+hard,8,thermal power station,industrial,True
+hard,8,wetland,water,False
+easy,8,airplane,transportation,False
+easy,8,airport,transportation,False
+easy,8,baseball diamond,public service,False
+easy,8,basketball court,public service,False
+easy,8,beach,water,False
+easy,8,bridge,transportation,False
+easy,8,chaparral,unutilized,True
+easy,8,church,public service,False
+easy,8,circular farmland,agriculture,False
+easy,8,cloud,cloud,True
+easy,8,commercial area,commercial,False
+easy,8,dense residential,residential,True
+easy,8,desert,unutilized,True
+easy,8,forest,agriculture,False
+easy,8,freeway,transportation,False
+easy,8,golf course,public service,False
+easy,8,ground track field,public service,False
+easy,8,harbor,transportation,False
+easy,8,industrial area,industrial,False
+easy,8,intersection,transportation,False
+easy,8,island,water,False
+easy,8,lake,water,False
+easy,8,meadow,agriculture,False
+easy,8,medium residential,residential,True
+easy,8,mobile home park,residential,True
+easy,8,mountain,unutilized,True
+easy,8,overpass,transportation,False
+easy,8,palace,public service,False
+easy,8,parking lot,transportation,False
+easy,8,railway,transportation,False
+easy,8,railway station,transportation,False
+easy,8,rectangular farmland,agriculture,False
+easy,8,river,water,False
+easy,8,roundabout,transportation,False
+easy,8,runway,transportation,False
+easy,8,sea ice,unutilized,True
+easy,8,ship,transportation,False
+easy,8,snowberg,unutilized,True
+easy,8,sparse residential,residential,True
+easy,8,stadium,public service,False
+easy,8,storage tank,industrial,False
+easy,8,tennis court,public service,False
+easy,8,terrace,agriculture,False
+easy,8,thermal power station,industrial,False
+easy,8,wetland,water,False
+hard,9,airplane,transportation,False
+hard,9,airport,transportation,False
+hard,9,baseball diamond,public service,False
+hard,9,basketball court,public service,False
+hard,9,beach,water,False
+hard,9,bridge,transportation,False
+hard,9,chaparral,unutilized,True
+hard,9,church,public service,False
+hard,9,circular farmland,agriculture,False
+hard,9,cloud,cloud,False
+hard,9,commercial area,commercial,False
+hard,9,dense residential,residential,False
+hard,9,desert,unutilized,False
+hard,9,forest,agriculture,False
+hard,9,freeway,transportation,False
+hard,9,golf course,public service,False
+hard,9,ground track field,public service,False
+hard,9,harbor,transportation,False
+hard,9,industrial area,industrial,False
+hard,9,intersection,transportation,True
+hard,9,island,water,False
+hard,9,lake,water,False
+hard,9,meadow,agriculture,False
+hard,9,medium residential,residential,False
+hard,9,mobile home park,residential,False
+hard,9,mountain,unutilized,False
+hard,9,overpass,transportation,True
+hard,9,palace,public service,True
+hard,9,parking lot,transportation,False
+hard,9,railway,transportation,False
+hard,9,railway station,transportation,False
+hard,9,rectangular farmland,agriculture,True
+hard,9,river,water,False
+hard,9,roundabout,transportation,False
+hard,9,runway,transportation,False
+hard,9,sea ice,unutilized,True
+hard,9,ship,transportation,False
+hard,9,snowberg,unutilized,False
+hard,9,sparse residential,residential,True
+hard,9,stadium,public service,False
+hard,9,storage tank,industrial,True
+hard,9,tennis court,public service,True
+hard,9,terrace,agriculture,False
+hard,9,thermal power station,industrial,True
+hard,9,wetland,water,False
+easy,9,airplane,transportation,False
+easy,9,airport,transportation,False
+easy,9,baseball diamond,public service,False
+easy,9,basketball court,public service,False
+easy,9,beach,water,False
+easy,9,bridge,transportation,False
+easy,9,chaparral,unutilized,False
+easy,9,church,public service,False
+easy,9,circular farmland,agriculture,True
+easy,9,cloud,cloud,True
+easy,9,commercial area,commercial,False
+easy,9,dense residential,residential,True
+easy,9,desert,unutilized,False
+easy,9,forest,agriculture,True
+easy,9,freeway,transportation,False
+easy,9,golf course,public service,False
+easy,9,ground track field,public service,False
+easy,9,harbor,transportation,False
+easy,9,industrial area,industrial,False
+easy,9,intersection,transportation,False
+easy,9,island,water,False
+easy,9,lake,water,False
+easy,9,meadow,agriculture,True
+easy,9,medium residential,residential,True
+easy,9,mobile home park,residential,True
+easy,9,mountain,unutilized,False
+easy,9,overpass,transportation,False
+easy,9,palace,public service,False
+easy,9,parking lot,transportation,False
+easy,9,railway,transportation,False
+easy,9,railway station,transportation,False
+easy,9,rectangular farmland,agriculture,True
+easy,9,river,water,False
+easy,9,roundabout,transportation,False
+easy,9,runway,transportation,False
+easy,9,sea ice,unutilized,False
+easy,9,ship,transportation,False
+easy,9,snowberg,unutilized,False
+easy,9,sparse residential,residential,True
+easy,9,stadium,public service,False
+easy,9,storage tank,industrial,False
+easy,9,tennis court,public service,False
+easy,9,terrace,agriculture,True
+easy,9,thermal power station,industrial,False
+easy,9,wetland,water,False
+hard,10,airplane,transportation,False
+hard,10,airport,transportation,False
+hard,10,baseball diamond,public service,False
+hard,10,basketball court,public service,False
+hard,10,beach,water,False
+hard,10,bridge,transportation,False
+hard,10,chaparral,unutilized,True
+hard,10,church,public service,False
+hard,10,circular farmland,agriculture,False
+hard,10,cloud,cloud,False
+hard,10,commercial area,commercial,False
+hard,10,dense residential,residential,False
+hard,10,desert,unutilized,False
+hard,10,forest,agriculture,False
+hard,10,freeway,transportation,False
+hard,10,golf course,public service,True
+hard,10,ground track field,public service,False
+hard,10,harbor,transportation,False
+hard,10,industrial area,industrial,True
+hard,10,intersection,transportation,False
+hard,10,island,water,False
+hard,10,lake,water,True
+hard,10,meadow,agriculture,True
+hard,10,medium residential,residential,False
+hard,10,mobile home park,residential,True
+hard,10,mountain,unutilized,False
+hard,10,overpass,transportation,True
+hard,10,palace,public service,False
+hard,10,parking lot,transportation,False
+hard,10,railway,transportation,False
+hard,10,railway station,transportation,False
+hard,10,rectangular farmland,agriculture,False
+hard,10,river,water,True
+hard,10,roundabout,transportation,False
+hard,10,runway,transportation,False
+hard,10,sea ice,unutilized,True
+hard,10,ship,transportation,False
+hard,10,snowberg,unutilized,False
+hard,10,sparse residential,residential,False
+hard,10,stadium,public service,True
+hard,10,storage tank,industrial,False
+hard,10,tennis court,public service,False
+hard,10,terrace,agriculture,False
+hard,10,thermal power station,industrial,False
+hard,10,wetland,water,False
+easy,10,airplane,transportation,False
+easy,10,airport,transportation,False
+easy,10,baseball diamond,public service,False
+easy,10,basketball court,public service,False
+easy,10,beach,water,False
+easy,10,bridge,transportation,False
+easy,10,chaparral,unutilized,True
+easy,10,church,public service,False
+easy,10,circular farmland,agriculture,True
+easy,10,cloud,cloud,False
+easy,10,commercial area,commercial,False
+easy,10,dense residential,residential,False
+easy,10,desert,unutilized,True
+easy,10,forest,agriculture,True
+easy,10,freeway,transportation,False
+easy,10,golf course,public service,False
+easy,10,ground track field,public service,False
+easy,10,harbor,transportation,False
+easy,10,industrial area,industrial,False
+easy,10,intersection,transportation,False
+easy,10,island,water,False
+easy,10,lake,water,False
+easy,10,meadow,agriculture,True
+easy,10,medium residential,residential,False
+easy,10,mobile home park,residential,False
+easy,10,mountain,unutilized,True
+easy,10,overpass,transportation,False
+easy,10,palace,public service,False
+easy,10,parking lot,transportation,False
+easy,10,railway,transportation,False
+easy,10,railway station,transportation,False
+easy,10,rectangular farmland,agriculture,True
+easy,10,river,water,False
+easy,10,roundabout,transportation,False
+easy,10,runway,transportation,False
+easy,10,sea ice,unutilized,True
+easy,10,ship,transportation,False
+easy,10,snowberg,unutilized,True
+easy,10,sparse residential,residential,False
+easy,10,stadium,public service,False
+easy,10,storage tank,industrial,False
+easy,10,tennis court,public service,False
+easy,10,terrace,agriculture,True
+easy,10,thermal power station,industrial,False
+easy,10,wetland,water,False
+hard,11,airplane,transportation,False
+hard,11,airport,transportation,False
+hard,11,baseball diamond,public service,False
+hard,11,basketball court,public service,False
+hard,11,beach,water,False
+hard,11,bridge,transportation,False
+hard,11,chaparral,unutilized,False
+hard,11,church,public service,True
+hard,11,circular farmland,agriculture,True
+hard,11,cloud,cloud,False
+hard,11,commercial area,commercial,False
+hard,11,dense residential,residential,False
+hard,11,desert,unutilized,False
+hard,11,forest,agriculture,True
+hard,11,freeway,transportation,False
+hard,11,golf course,public service,True
+hard,11,ground track field,public service,False
+hard,11,harbor,transportation,False
+hard,11,industrial area,industrial,True
+hard,11,intersection,transportation,False
+hard,11,island,water,False
+hard,11,lake,water,False
+hard,11,meadow,agriculture,False
+hard,11,medium residential,residential,False
+hard,11,mobile home park,residential,True
+hard,11,mountain,unutilized,False
+hard,11,overpass,transportation,True
+hard,11,palace,public service,False
+hard,11,parking lot,transportation,False
+hard,11,railway,transportation,False
+hard,11,railway station,transportation,False
+hard,11,rectangular farmland,agriculture,False
+hard,11,river,water,False
+hard,11,roundabout,transportation,True
+hard,11,runway,transportation,True
+hard,11,sea ice,unutilized,False
+hard,11,ship,transportation,False
+hard,11,snowberg,unutilized,False
+hard,11,sparse residential,residential,False
+hard,11,stadium,public service,False
+hard,11,storage tank,industrial,False
+hard,11,tennis court,public service,False
+hard,11,terrace,agriculture,False
+hard,11,thermal power station,industrial,True
+hard,11,wetland,water,False
+easy,11,airplane,transportation,False
+easy,11,airport,transportation,False
+easy,11,baseball diamond,public service,False
+easy,11,basketball court,public service,False
+easy,11,beach,water,True
+easy,11,bridge,transportation,False
+easy,11,chaparral,unutilized,False
+easy,11,church,public service,False
+easy,11,circular farmland,agriculture,False
+easy,11,cloud,cloud,True
+easy,11,commercial area,commercial,True
+easy,11,dense residential,residential,False
+easy,11,desert,unutilized,False
+easy,11,forest,agriculture,False
+easy,11,freeway,transportation,False
+easy,11,golf course,public service,False
+easy,11,ground track field,public service,False
+easy,11,harbor,transportation,False
+easy,11,industrial area,industrial,True
+easy,11,intersection,transportation,False
+easy,11,island,water,True
+easy,11,lake,water,True
+easy,11,meadow,agriculture,False
+easy,11,medium residential,residential,False
+easy,11,mobile home park,residential,False
+easy,11,mountain,unutilized,False
+easy,11,overpass,transportation,False
+easy,11,palace,public service,False
+easy,11,parking lot,transportation,False
+easy,11,railway,transportation,False
+easy,11,railway station,transportation,False
+easy,11,rectangular farmland,agriculture,False
+easy,11,river,water,True
+easy,11,roundabout,transportation,False
+easy,11,runway,transportation,False
+easy,11,sea ice,unutilized,False
+easy,11,ship,transportation,False
+easy,11,snowberg,unutilized,False
+easy,11,sparse residential,residential,False
+easy,11,stadium,public service,False
+easy,11,storage tank,industrial,True
+easy,11,tennis court,public service,False
+easy,11,terrace,agriculture,False
+easy,11,thermal power station,industrial,True
+easy,11,wetland,water,True
+hard,12,airplane,transportation,False
+hard,12,airport,transportation,False
+hard,12,baseball diamond,public service,False
+hard,12,basketball court,public service,False
+hard,12,beach,water,False
+hard,12,bridge,transportation,False
+hard,12,chaparral,unutilized,False
+hard,12,church,public service,True
+hard,12,circular farmland,agriculture,False
+hard,12,cloud,cloud,False
+hard,12,commercial area,commercial,False
+hard,12,dense residential,residential,False
+hard,12,desert,unutilized,False
+hard,12,forest,agriculture,True
+hard,12,freeway,transportation,False
+hard,12,golf course,public service,True
+hard,12,ground track field,public service,False
+hard,12,harbor,transportation,False
+hard,12,industrial area,industrial,False
+hard,12,intersection,transportation,False
+hard,12,island,water,True
+hard,12,lake,water,False
+hard,12,meadow,agriculture,False
+hard,12,medium residential,residential,False
+hard,12,mobile home park,residential,False
+hard,12,mountain,unutilized,True
+hard,12,overpass,transportation,True
+hard,12,palace,public service,False
+hard,12,parking lot,transportation,True
+hard,12,railway,transportation,False
+hard,12,railway station,transportation,False
+hard,12,rectangular farmland,agriculture,False
+hard,12,river,water,False
+hard,12,roundabout,transportation,False
+hard,12,runway,transportation,False
+hard,12,sea ice,unutilized,True
+hard,12,ship,transportation,False
+hard,12,snowberg,unutilized,False
+hard,12,sparse residential,residential,False
+hard,12,stadium,public service,True
+hard,12,storage tank,industrial,True
+hard,12,tennis court,public service,False
+hard,12,terrace,agriculture,False
+hard,12,thermal power station,industrial,False
+hard,12,wetland,water,False
+easy,12,airplane,transportation,False
+easy,12,airport,transportation,False
+easy,12,baseball diamond,public service,False
+easy,12,basketball court,public service,False
+easy,12,beach,water,False
+easy,12,bridge,transportation,False
+easy,12,chaparral,unutilized,True
+easy,12,church,public service,False
+easy,12,circular farmland,agriculture,False
+easy,12,cloud,cloud,False
+easy,12,commercial area,commercial,True
+easy,12,dense residential,residential,True
+easy,12,desert,unutilized,True
+easy,12,forest,agriculture,False
+easy,12,freeway,transportation,False
+easy,12,golf course,public service,False
+easy,12,ground track field,public service,False
+easy,12,harbor,transportation,False
+easy,12,industrial area,industrial,False
+easy,12,intersection,transportation,False
+easy,12,island,water,False
+easy,12,lake,water,False
+easy,12,meadow,agriculture,False
+easy,12,medium residential,residential,True
+easy,12,mobile home park,residential,True
+easy,12,mountain,unutilized,True
+easy,12,overpass,transportation,False
+easy,12,palace,public service,False
+easy,12,parking lot,transportation,False
+easy,12,railway,transportation,False
+easy,12,railway station,transportation,False
+easy,12,rectangular farmland,agriculture,False
+easy,12,river,water,False
+easy,12,roundabout,transportation,False
+easy,12,runway,transportation,False
+easy,12,sea ice,unutilized,True
+easy,12,ship,transportation,False
+easy,12,snowberg,unutilized,True
+easy,12,sparse residential,residential,True
+easy,12,stadium,public service,False
+easy,12,storage tank,industrial,False
+easy,12,tennis court,public service,False
+easy,12,terrace,agriculture,False
+easy,12,thermal power station,industrial,False
+easy,12,wetland,water,False

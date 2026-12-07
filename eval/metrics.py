@@ -22,3 +22,13 @@ def fpr95(is_known, score):
     # Share of unknown items accepted when the threshold keeps 95% of known items.
     fpr, tpr, _ = roc_curve(is_known, score)
     return fpr[np.searchsorted(tpr, 0.95)]
+
+def oscr(is_known, score, correct):
+    # Open-Set Classification Rate: area under CCR vs. FPR over all thresholds.
+    # CCR = share of known items accepted AND correctly named; FPR = share of unknown items accepted.
+    # Equals AUROC when every known item is named correctly.
+    is_known, correct = np.asarray(is_known, bool), np.asarray(correct, bool)
+    order = np.argsort(-np.asarray(score))
+    ccr = np.r_[0, np.cumsum((is_known & correct)[order]) / is_known.sum()]
+    fpr = np.r_[0, np.cumsum(~is_known[order]) / (~is_known).sum()]
+    return np.sum((fpr[1:] - fpr[:-1]) * (ccr[1:] + ccr[:-1]) / 2)

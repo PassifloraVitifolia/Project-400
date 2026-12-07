@@ -44,34 +44,41 @@ Types: **1a** image VLMs · **1b** pixel VLMs · **2a** image-level scores · **
   - [ ] Literature watch: no native method found so far (the project gap)
 
 ## B — Analysis
-Each step answers one question and gives one design rule for C. Order: literature check → experiment (with one competitor of the same level, on our data) → design rule. Notebooks: `B<step>_<topic>.ipynb`.
+Each step answers one question and gives one design rule for C. Order: literature check → literature anchor (which published comparison we reproduce or extend, and what we add) → experiment (with one competitor of the same level, on our data) → design rule. Research reports are kept locally in `research/` (not in git). Notebooks: `B<step>_<topic>.ipynb`.
 
 ### B0 — Setup for all steps
 - [x] Split rule: hierarchy from the 8 Million-AID top-level groups (our own class assignment; `cloud` is its own group). Hard = a sibling stays known, easy = whole groups unknown
-- [x] Known/unknown class splits: 10 of 45 classes unknown, 5 hard + 5 easy seeds; `data/splits/resisc45_openset.csv`
-- [x] Ground-truth clusters: pure, n = 1, 5, 10, 20, 50, 20 per class and size; `data/splits/resisc45_clusters.csv` (impure clusters in B3)
-- [x] AUROC and FPR95 in `eval/metrics.py`; naming accuracy inline (AURC added when needed)
+- [x] Known/unknown class splits: 10 of 45 classes unknown, 13 hard + 13 easy seeds (easy = all 13 possible group combinations; 13 paired seeds allow significance tests); `data/splits/resisc45_openset.csv`
+- [x] Ground-truth clusters: pure, n = 1, 2, 5, 10, 20, 50, 140, 20 per class and size (1 per class for n = 140); `data/splits/resisc45_clusters.csv` (impure clusters in B3)
+- [x] AUROC, FPR95 and OSCR in `eval/metrics.py`; naming accuracy inline (AURC added when needed)
 - [x] Naive baseline on all splits and sizes, with class-level diagnostics (`B0_setup`, FINDINGS F4–F10)
 
-### B1 — Combining a cluster's images
+### B1 — Combining a cluster's images (done, Dec 8; `B1_aggregation`, FINDINGS F11–F15)
 - **Needs from A:** MSP, max cosine, margin; mean embedding, majority vote.
 - **Literature check (done, Dec 7):** no paper compares combination rules for rejecting a whole cluster. Closest: SCD and ClusterMine name clusters by vote but never reject; 2608.02469 rejects clusters with no confident vote, but without CLIP and without comparing rules; HOoD and CADet test groups but need labelled reference images.
+- **Literature anchor:** COOkeD (Humblot-Renaux et al., ICCVW 2025): MSP of averaged probabilities vs. entropy vs. average of individual MSPs, across models (averaging MSPs is worst). Gated cluster voting of the AnimalCLEF 2026 pipeline (arXiv 2608.02469). Majority-vote naming of SCD (arXiv 2304.02364) and ClusterMine (WACV 2026). Detection vs. sample size curves of Failing Loudly (NeurIPS 2019). We add: the comparison moved from models to images in a cluster, vote share as a reject score, median/weighted prototypes (TraNFS), sweep over n.
 - **Competitor:** confidence + margin voting (2608.02469), to be confirmed.
 - **Question:** which way of combining the images of a given cluster best separates known from unknown clusters and names known clusters correctly?
-- **Experiment:** the score is fixed (MSP) and only the combination changes:
-  - mean embedding → MSP
-  - mean of the image MSPs
-  - vote share of the majority name
-  - competitor
-  
-  Pure clusters with n = 1, 5, 10, 20, 50. Repeated with max cosine and margin: the ranking of the combinations should not change.
-- **Metrics:** AUROC and FPR95 (threshold-free, so no rejection rule is needed yet); naming accuracy on known clusters.
+- **Experiment:** per-image probabilities p_i are fixed (MSP / MCM); only the combination into one cluster score changes (p̄ = mean of p_i inside one cluster, H = entropy):
+  - R1 mean of image MSPs (COOkeD)
+  - R2 max p̄ (deep ensembles, COOkeD; own variant per cluster)
+  - R3 −H(p̄) (Ovadia 2019, Depeweg 2018; own variant)
+  - R4 −mean H(p_i) (Depeweg 2018; own variant)
+  - R5 −[H(p̄) − mean H(p_i)], disagreement (BALD / Depeweg; own variant)
+  - R6 vote share of the majority name (SCD, ClusterMine, AnimalCLEF)
+  - R7 max / median / top-10% mean of image MSPs (medical slice-to-patient aggregation)
+  - R8 mean embedding → MSP = B0 naive baseline (IJB-C AvePool, MCM; own variant)
+  - competitor: confidence + margin gated voting (AnimalCLEF 2026), thresholds from `val` known clusters only
+
+  Pure clusters with n = 1, 2, 5, 10, 20, 50, 140; 13 hard + 13 easy splits, same clusters for every rule (paired). Robustness: repeated with max cosine instead of MSP.
+- **Metrics:** AUROC, FPR95, OSCR (naming + rejection together) and naming accuracy on known clusters; paired Wilcoxon over seeds with Holm correction; flag AUROC < 0.5.
 - **Distinguishes:** whether averaging removes noise (AUROC rises with n), or whether the disagreement between members carries the signal (vote share wins).
 - **Design rule:** how the method should combine a cluster's images, and the cluster size it needs.
 
 ### B2 — Near-OOD
 - **Needs from A:** max cosine, margin, energy, MCM, NegLabel.
-- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Literature check (first round, Dec 7):** no RS study compares zero-shot scores on near-OOD; RS OSR surveys still to search.
+- **Literature anchor:** MCM (Ming et al., NeurIPS 2022): softmax-scaled MSP vs. max cosine on the hard ImageNet-10/20 split. Level vs. sharpness (De la Jara et al., arXiv 2607.26582, preprint). We add: RS sibling-controlled splits, cluster level, RemoteCLIP; a NegLabel/EOE check (COOkeD reports NegLabel < MCM on satellite images); hubness diagnosis with CSLS/QB-Norm-style correction (own adaptation).
 - **Competitor:** one method of this level, run on our data (chosen after the literature check).
 - **Question:** why does rejection fail when a similar ("sibling") class stays in the vocabulary?
 - **Experiment:** best setting of B1 on the easy vs. hard splits; where the unrejected unknown clusters are mapped; relative score (MSP) vs. absolute score (max cosine) vs. margin.
@@ -83,7 +90,8 @@ Each step answers one question and gives one design rule for C. Order: literatur
 
 ### B3 — Impure clusters
 - **Needs from A:** the aggregations of B1.
-- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Literature check (first round, Dec 7):** no GCD/open-world paper reports naming or novelty detection vs. injected impurity.
+- **Literature anchor:** TraNFS (Liang et al., CVPR 2022): mean vs. geometric median vs. weighted prototypes under symmetric, paired and outlier contamination (0–60%). VisDiff (Dunlap et al., CVPR 2024): purity sweep for naming image sets. We add: given RS clusters at 100/80/60% purity, majority vote as competitor, effect on cluster-level AUROC/FPR95, sibling vs. random contaminants.
 - **Competitor:** one method of this level, run on our data (chosen after the literature check).
 - **Question:** how do naming and confidence degrade when clusters are mixed?
 - **Experiment:** purity 100 / 80 / 60%; the three aggregations of B1; naming accuracy and AUROC.
@@ -92,7 +100,8 @@ Each step answers one question and gives one design rule for C. Order: literatur
 
 ### B4 — Prompt and backbone
 - **Needs from A:** both prompt sets; optionally one more RS VLM.
-- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Literature check (first round, Dec 7):** RS VLM papers report zero-shot accuracy only; no confidence/OOD comparison across RS VLMs found. No peer-reviewed paper uses prompt disagreement as an OOD score.
+- **Literature anchor:** Vaze et al. (ICLR 2022): closed-set accuracy vs. AUROC correlation (ρ = 0.95); Miller et al. (arXiv 2403.16528) for VLMs. Ming & Li (IJCV 2024): adaptation changes the best OOD score. Reference accuracies: RS-TransCLIP (arXiv 2409.00698). We add: the test at cluster level on RS (B0 already shows RemoteCLIP names better without rejecting better); prompt disagreement as a score (own variant of MCM/TAG prompt ensembling).
 - **Competitor:** one method of this level, run on our data (chosen after the literature check).
 - **Question:** does confidence depend on the prompt set and on the VLM?
 - **Experiment:** best setting of B1–B3 with `SINGLE` vs. `CLIP_RESISC45` and CLIP vs. RemoteCLIP; agreement across prompts as a score.
@@ -104,6 +113,7 @@ Frozen until ENS 492: no tasks here yet.
 
 **Notes from B** (one line per design rule, added when a B step is done):
 - B0 (observation, not yet a rule): some names attract many unknown clusters (`terrace`, `parking lot`); the method may need per-name calibration (F10).
+- B1: score each image, then average (entropy-based, R4); do not use voting or disagreement alone as the reject score; the sibling (near-OOD) problem is not solved by aggregation and must be handled by the score (B2).
 
 ## Adding a new paper
 1. Read it: weights, output type, reported numbers and protocol, training data (leakage check).
