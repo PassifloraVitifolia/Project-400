@@ -3,74 +3,112 @@
 `[x]` done · `[ ]` to do
 
 ## Approach
-1. **Build each level's baselines on their own:** every model and method is reproduced under its own paper's conditions (model, data, metric).
-2. **Then connect the levels (section 3):** adapters and shared-protocol decisions are made only after all levels have verified baselines.
+The project has three parts:
+- **A — Components:** the building blocks, grouped by type (1a–2c). Only the components needed by the analysis are built; other results are cited from the literature (see `BASELINES.md`).
+- **B — Analysis:** a few questions, each ending with a design rule for the method. Every step starts from the naive baseline and changes one part.
+- **C — Method (ENS 492):** a cluster-level naming and rejection method that targets the weaknesses found in B. Frozen until ENS 492.
 
-## Shared protocol (used in section 3 and for 1a comparisons)
-- **Data:** RESISC45 with our stratified split `data/splits/resisc45_seed0.csv` (420 / 140 / 140 images per class). More datasets later.
+**A and B are built together:** A starts minimal. When a B step needs a component, it is added to A with the tag `(needed by Bx)`.
+
+## Shared protocol
+- **Data:** RESISC45 with our stratified split `data/splits/resisc45_seed0.csv` (420 / 140 / 140 images per class).
 - **Backbone:** ViT-B-32 wherever available.
-- **Prompts:** report both `SINGLE` and `CLIP_RESISC45` (`methods/prompts.py`).
+- **Prompts:** `SINGLE` and `CLIP_RESISC45` (`methods/prompts.py`).
 - **Tuning:** thresholds and hyperparameters are chosen on `val` only, never on `test`.
+- **Naive baseline:** CLIP + mean embedding + MSP (see `BASELINES.md`).
+- **Clusters are given:** we never run clustering. Clusters are built from ground-truth labels; the question is how to combine their images.
 
 ## 0 — Setup
 - [x] Environment and model loading (`00_model_check`)
 - [x] Shared code: `data/resisc45.py`, `methods/vlm.py`, `methods/prompts.py`, `eval/metrics.py`
-- [x] `FINDINGS.md` for results and observations
+- [x] `FINDINGS.md`, `BASELINES.md`
 
-## 1a — CLIP-like VLMs (image-level naming)
-Output: image × class scores. Metric: top-1 accuracy (+ per-class).
-- [x] CLIP + RemoteCLIP: reproduce RemoteCLIP Table III on RESISC45 (`1a_01`)
-- [ ] GeoRSCLIP: read paper, reproduce (`1a_02`); check `strict=False` loading
-- [ ] SkyCLIP: read paper, reproduce (`1a_03`)
-- [ ] Optional: RemoteCLIP activation check (GELU vs. QuickGELU)
-- [ ] Comparison: all VLMs × both prompt sets, per-class plot (`1a_99`), saved to `results/1a_accuracy.csv`
+## A — Components
+Types: **1a** image VLMs · **1b** pixel VLMs · **2a** image-level scores · **2b** cluster naming · **2c** cluster naming + rejection.
 
-## 1b — Pixel-based VLMs (pixel-level naming)
-Output: pixel × class scores. Metric: mIoU.
-- [ ] Pick segmentation dataset(s) used in the papers
-- [ ] SegEarth-OV: reproduce mIoU (`1b_01`)
-- [ ] SkySense-O: check weight availability, reproduce mIoU (`1b_02`)
+- **1a — Image VLMs**
+  - [x] CLIP, RemoteCLIP: RemoteCLIP Table III reproduced on RESISC45 (`1a_01`)
+  - [ ] One more RS VLM (GeoRSCLIP / SkyCLIP / GRAFT) (needed by B4, optional)
+- **1b — Pixel VLMs**
+  - [ ] SegEarth-OV, SkySense-O (optional, ENS 492)
+- **2a — Image-level scores** (in `scores/`)
+  - [x] MSP (needed by B0, B1; inline in `B0_setup`)
+  - [ ] Max cosine, margin (needed by B1 robustness check, B2)
+  - [ ] Energy: checked on a toy example (needed by B2)
+  - [ ] MCM, NegLabel: checked against the official code on a small input (needed by B2)
+- **2b — Cluster naming**
+  - [x] Mean embedding (needed by B0, B1; inline in `B0_setup`)
+  - [ ] Majority vote + vote share as score (needed by B1; vote share from SCD, Han et al. 2304.02364, Eq. 2)
+  - [ ] Confidence + margin voting, no confident vote → UNMAPPED (competitor candidate for B1; 2608.02469)
+- **2c — Cluster naming + rejection**
+  - [ ] Literature watch: no native method found so far (the project gap)
 
-## 2a — Image-level rejection
-Output: (name, confidence) per image. Metrics: AUROC, FPR95.
-Verification setting: CLIP ViT-B/16, ImageNet-1k val (ID) vs. Textures (OOD); extend to more OOD sets if time allows.
-- [ ] Data: ImageNet-1k val (gated on Hugging Face) and Textures (DTD)
-- [ ] Add AUROC and FPR95 to `eval/metrics.py`
-- [ ] MSP and Energy (as reported in the MCM / NegLabel tables) (`2a_01`)
-- [ ] MCM (`2a_01`)
-- [ ] GL-MCM (`2a_02`)
-- [ ] NegLabel (`2a_03`)
+## B — Analysis
+Each step answers one question and gives one design rule for C. Order: literature check → experiment (with one competitor of the same level, on our data) → design rule. Notebooks: `B<step>_<topic>.ipynb`.
 
-## 2b — Cluster-level naming
-Output: name per cluster. Metric: cluster naming accuracy (as defined in each paper).
-- [ ] SCD: read paper, pick its smallest reported setting, reproduce (`2b_01`)
-- [ ] Mean embedding and majority vote as simple baselines in the same setting
+### B0 — Setup for all steps
+- [x] Split rule: hierarchy from the 8 Million-AID top-level groups (our own class assignment; `cloud` is its own group). Hard = a sibling stays known, easy = whole groups unknown
+- [x] Known/unknown class splits: 10 of 45 classes unknown, 5 hard + 5 easy seeds; `data/splits/resisc45_openset.csv`
+- [x] Ground-truth clusters: pure, n = 1, 5, 10, 20, 50, 20 per class and size; `data/splits/resisc45_clusters.csv` (impure clusters in B3)
+- [x] AUROC and FPR95 in `eval/metrics.py`; naming accuracy inline (AURC added when needed)
+- [x] Naive baseline on all splits and sizes, with class-level diagnostics (`B0_setup`, FINDINGS F4–F10)
 
-## 2c — Cluster-level naming + rejection
-Output: (name, confidence) per cluster. Metrics: AUROC, FPR95, AURC.
-- [ ] Literature check: any native method? (none found so far; this is the project gap)
+### B1 — Combining a cluster's images
+- **Needs from A:** MSP, max cosine, margin; mean embedding, majority vote.
+- **Literature check (done, Dec 7):** no paper compares combination rules for rejecting a whole cluster. Closest: SCD and ClusterMine name clusters by vote but never reject; 2608.02469 rejects clusters with no confident vote, but without CLIP and without comparing rules; HOoD and CADet test groups but need labelled reference images.
+- **Competitor:** confidence + margin voting (2608.02469), to be confirmed.
+- **Question:** which way of combining the images of a given cluster best separates known from unknown clusters and names known clusters correctly?
+- **Experiment:** the score is fixed (MSP) and only the combination changes:
+  - mean embedding → MSP
+  - mean of the image MSPs
+  - vote share of the majority name
+  - competitor
+  
+  Pure clusters with n = 1, 5, 10, 20, 50. Repeated with max cosine and margin: the ranking of the combinations should not change.
+- **Metrics:** AUROC and FPR95 (threshold-free, so no rejection rule is needed yet); naming accuracy on known clusters.
+- **Distinguishes:** whether averaging removes noise (AUROC rises with n), or whether the disagreement between members carries the signal (vote share wins).
+- **Design rule:** how the method should combine a cluster's images, and the cluster size it needs.
 
-## 3 — Connecting levels (shared RS benchmark)
-Adapter decisions are made here.
-- [ ] Known/unknown class splits on RESISC45: easy and hard, 10 of 45 unknown, 5 seeds (closeness from text embeddings averaged over all 1a VLMs)
-- [ ] 1b → 1a: pixel → image adapter (pixel majority, mean score)
-- [ ] 1a × 2a: every VLM with every rejection score
-- [ ] Clusters on RESISC45: ground-truth clusters (purity 100 / 80 / 60%), then computed clusters (k-means)
-- [ ] 1a × 2b: every VLM with every naming strategy
-- [ ] 2a → 2c: image scores lifted to clusters
-- [ ] 2b → 2c: native cluster confidences (mean-embedding softmax, vote ratio)
-- [ ] Full comparison table and weakness analysis → ENS 492 directions
+### B2 — Near-OOD
+- **Needs from A:** max cosine, margin, energy, MCM, NegLabel.
+- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Competitor:** one method of this level, run on our data (chosen after the literature check).
+- **Question:** why does rejection fail when a similar ("sibling") class stays in the vocabulary?
+- **Experiment:** best setting of B1 on the easy vs. hard splits; where the unrejected unknown clusters are mapped; relative score (MSP) vs. absolute score (max cosine) vs. margin.
+- **Distinguishes:** whether the problem lies in the embedding space (the images are really close) or in the scoring (softmax hides absolute similarity).
+- **Design rule:** a better score, or extra information beyond the embedding.
+
+### B2.5 — Second dataset
+- [ ] Confirm the main findings of B1–B2 on a second dataset (candidate: AID, after a leakage check)
+
+### B3 — Impure clusters
+- **Needs from A:** the aggregations of B1.
+- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Competitor:** one method of this level, run on our data (chosen after the literature check).
+- **Question:** how do naming and confidence degrade when clusters are mixed?
+- **Experiment:** purity 100 / 80 / 60%; the three aggregations of B1; naming accuracy and AUROC.
+- **Distinguishes:** whether the mean embedding drifts to a wrong but confident name while voting stays robust, and whether confidence drops with impurity.
+- **Design rule:** whether a robust aggregation is needed, and whether impure clusters should also be UNMAPPED.
+
+### B4 — Prompt and backbone
+- **Needs from A:** both prompt sets; optionally one more RS VLM.
+- **Literature check:** is this question already answered? If yes, cite it and shorten the step.
+- **Competitor:** one method of this level, run on our data (chosen after the literature check).
+- **Question:** does confidence depend on the prompt set and on the VLM?
+- **Experiment:** best setting of B1–B3 with `SINGLE` vs. `CLIP_RESISC45` and CLIP vs. RemoteCLIP; agreement across prompts as a score.
+- **Distinguishes:** whether confident errors change with the prompt while correct answers stay stable, and whether better naming (RemoteCLIP) also means better rejection.
+- **Design rule:** candidate signal (prompt agreement) and choice of backbone.
+
+## C — Method (ENS 492)
+Frozen until ENS 492: no tasks here yet.
+
+**Notes from B** (one line per design rule, added when a B step is done):
+- B0 (observation, not yet a rule): some names attract many unknown clusters (`terrace`, `parking lot`); the method may need per-name calibration (F10).
 
 ## Adding a new paper
 1. Read it: weights, output type, reported numbers and protocol, training data (leakage check).
-2. Place it:
-   - image/text embeddings → 1a
-   - pixel-level outputs → 1b
-   - image-level confidence → 2a
-   - cluster naming → 2b
-   - cluster naming + rejection → 2c
-   - prompts or vocabulary → `methods/prompts.py`
-3. Reproduce under its own paper's conditions → add a line in its section → connect it in section 3.
+2. Place it in a component type (1a–2c) and decide whether to reproduce or cite it (`BASELINES.md`).
+3. Add it only if it answers a B question or is a needed baseline for C.
 
 ## Findings
 See `FINDINGS.md`.
