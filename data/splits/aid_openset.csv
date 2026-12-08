@@ -1,0 +1,781 @@
+setting,seed,class,group,unknown
+hard,0,airport,transportation,True
+hard,0,bare land,unutilized,False
+hard,0,baseball field,public service,False
+hard,0,beach,water,True
+hard,0,bridge,transportation,False
+hard,0,center,commercial,True
+hard,0,church,public service,False
+hard,0,commercial,commercial,True
+hard,0,dense residential,residential,False
+hard,0,desert,unutilized,False
+hard,0,farmland,agriculture,True
+hard,0,forest,agriculture,False
+hard,0,industrial,industrial,False
+hard,0,meadow,agriculture,False
+hard,0,medium residential,residential,False
+hard,0,mountain,unutilized,False
+hard,0,park,public service,False
+hard,0,parking,transportation,True
+hard,0,playground,public service,True
+hard,0,pond,water,False
+hard,0,port,transportation,False
+hard,0,railway station,transportation,False
+hard,0,resort,commercial,False
+hard,0,river,water,False
+hard,0,school,public service,False
+hard,0,sparse residential,residential,False
+hard,0,square,public service,True
+hard,0,stadium,public service,False
+hard,0,storage tanks,industrial,False
+hard,0,viaduct,transportation,True
+easy,0,airport,transportation,False
+easy,0,bare land,unutilized,False
+easy,0,baseball field,public service,False
+easy,0,beach,water,True
+easy,0,bridge,transportation,False
+easy,0,center,commercial,False
+easy,0,church,public service,False
+easy,0,commercial,commercial,False
+easy,0,dense residential,residential,True
+easy,0,desert,unutilized,False
+easy,0,farmland,agriculture,True
+easy,0,forest,agriculture,True
+easy,0,industrial,industrial,False
+easy,0,meadow,agriculture,True
+easy,0,medium residential,residential,True
+easy,0,mountain,unutilized,False
+easy,0,park,public service,False
+easy,0,parking,transportation,False
+easy,0,playground,public service,False
+easy,0,pond,water,True
+easy,0,port,transportation,False
+easy,0,railway station,transportation,False
+easy,0,resort,commercial,False
+easy,0,river,water,True
+easy,0,school,public service,False
+easy,0,sparse residential,residential,True
+easy,0,square,public service,False
+easy,0,stadium,public service,False
+easy,0,storage tanks,industrial,False
+easy,0,viaduct,transportation,False
+hard,1,airport,transportation,False
+hard,1,bare land,unutilized,True
+hard,1,baseball field,public service,False
+hard,1,beach,water,False
+hard,1,bridge,transportation,False
+hard,1,center,commercial,True
+hard,1,church,public service,False
+hard,1,commercial,commercial,True
+hard,1,dense residential,residential,False
+hard,1,desert,unutilized,False
+hard,1,farmland,agriculture,True
+hard,1,forest,agriculture,True
+hard,1,industrial,industrial,False
+hard,1,meadow,agriculture,False
+hard,1,medium residential,residential,False
+hard,1,mountain,unutilized,False
+hard,1,park,public service,True
+hard,1,parking,transportation,False
+hard,1,playground,public service,False
+hard,1,pond,water,False
+hard,1,port,transportation,False
+hard,1,railway station,transportation,False
+hard,1,resort,commercial,False
+hard,1,river,water,True
+hard,1,school,public service,False
+hard,1,sparse residential,residential,False
+hard,1,square,public service,True
+hard,1,stadium,public service,False
+hard,1,storage tanks,industrial,False
+hard,1,viaduct,transportation,True
+easy,1,airport,transportation,False
+easy,1,bare land,unutilized,True
+easy,1,baseball field,public service,False
+easy,1,beach,water,True
+easy,1,bridge,transportation,False
+easy,1,center,commercial,True
+easy,1,church,public service,False
+easy,1,commercial,commercial,True
+easy,1,dense residential,residential,False
+easy,1,desert,unutilized,True
+easy,1,farmland,agriculture,False
+easy,1,forest,agriculture,False
+easy,1,industrial,industrial,False
+easy,1,meadow,agriculture,False
+easy,1,medium residential,residential,False
+easy,1,mountain,unutilized,True
+easy,1,park,public service,False
+easy,1,parking,transportation,False
+easy,1,playground,public service,False
+easy,1,pond,water,True
+easy,1,port,transportation,False
+easy,1,railway station,transportation,False
+easy,1,resort,commercial,True
+easy,1,river,water,True
+easy,1,school,public service,False
+easy,1,sparse residential,residential,False
+easy,1,square,public service,False
+easy,1,stadium,public service,False
+easy,1,storage tanks,industrial,False
+easy,1,viaduct,transportation,False
+hard,2,airport,transportation,True
+hard,2,bare land,unutilized,False
+hard,2,baseball field,public service,False
+hard,2,beach,water,True
+hard,2,bridge,transportation,True
+hard,2,center,commercial,False
+hard,2,church,public service,False
+hard,2,commercial,commercial,True
+hard,2,dense residential,residential,False
+hard,2,desert,unutilized,False
+hard,2,farmland,agriculture,False
+hard,2,forest,agriculture,False
+hard,2,industrial,industrial,False
+hard,2,meadow,agriculture,False
+hard,2,medium residential,residential,True
+hard,2,mountain,unutilized,True
+hard,2,park,public service,False
+hard,2,parking,transportation,True
+hard,2,playground,public service,False
+hard,2,pond,water,False
+hard,2,port,transportation,False
+hard,2,railway station,transportation,False
+hard,2,resort,commercial,True
+hard,2,river,water,False
+hard,2,school,public service,False
+hard,2,sparse residential,residential,True
+hard,2,square,public service,False
+hard,2,stadium,public service,False
+hard,2,storage tanks,industrial,False
+hard,2,viaduct,transportation,False
+easy,2,airport,transportation,True
+easy,2,bare land,unutilized,False
+easy,2,baseball field,public service,False
+easy,2,beach,water,True
+easy,2,bridge,transportation,True
+easy,2,center,commercial,False
+easy,2,church,public service,False
+easy,2,commercial,commercial,False
+easy,2,dense residential,residential,False
+easy,2,desert,unutilized,False
+easy,2,farmland,agriculture,False
+easy,2,forest,agriculture,False
+easy,2,industrial,industrial,False
+easy,2,meadow,agriculture,False
+easy,2,medium residential,residential,False
+easy,2,mountain,unutilized,False
+easy,2,park,public service,False
+easy,2,parking,transportation,True
+easy,2,playground,public service,False
+easy,2,pond,water,True
+easy,2,port,transportation,True
+easy,2,railway station,transportation,True
+easy,2,resort,commercial,False
+easy,2,river,water,True
+easy,2,school,public service,False
+easy,2,sparse residential,residential,False
+easy,2,square,public service,False
+easy,2,stadium,public service,False
+easy,2,storage tanks,industrial,False
+easy,2,viaduct,transportation,True
+hard,3,airport,transportation,False
+hard,3,bare land,unutilized,True
+hard,3,baseball field,public service,False
+hard,3,beach,water,False
+hard,3,bridge,transportation,False
+hard,3,center,commercial,True
+hard,3,church,public service,True
+hard,3,commercial,commercial,False
+hard,3,dense residential,residential,False
+hard,3,desert,unutilized,True
+hard,3,farmland,agriculture,True
+hard,3,forest,agriculture,False
+hard,3,industrial,industrial,False
+hard,3,meadow,agriculture,False
+hard,3,medium residential,residential,True
+hard,3,mountain,unutilized,False
+hard,3,park,public service,False
+hard,3,parking,transportation,False
+hard,3,playground,public service,False
+hard,3,pond,water,False
+hard,3,port,transportation,False
+hard,3,railway station,transportation,True
+hard,3,resort,commercial,True
+hard,3,river,water,False
+hard,3,school,public service,False
+hard,3,sparse residential,residential,False
+hard,3,square,public service,True
+hard,3,stadium,public service,False
+hard,3,storage tanks,industrial,False
+hard,3,viaduct,transportation,False
+easy,3,airport,transportation,True
+easy,3,bare land,unutilized,False
+easy,3,baseball field,public service,False
+easy,3,beach,water,False
+easy,3,bridge,transportation,True
+easy,3,center,commercial,True
+easy,3,church,public service,False
+easy,3,commercial,commercial,True
+easy,3,dense residential,residential,False
+easy,3,desert,unutilized,False
+easy,3,farmland,agriculture,False
+easy,3,forest,agriculture,False
+easy,3,industrial,industrial,False
+easy,3,meadow,agriculture,False
+easy,3,medium residential,residential,False
+easy,3,mountain,unutilized,False
+easy,3,park,public service,False
+easy,3,parking,transportation,True
+easy,3,playground,public service,False
+easy,3,pond,water,False
+easy,3,port,transportation,True
+easy,3,railway station,transportation,True
+easy,3,resort,commercial,True
+easy,3,river,water,False
+easy,3,school,public service,False
+easy,3,sparse residential,residential,False
+easy,3,square,public service,False
+easy,3,stadium,public service,False
+easy,3,storage tanks,industrial,False
+easy,3,viaduct,transportation,True
+hard,4,airport,transportation,False
+hard,4,bare land,unutilized,False
+hard,4,baseball field,public service,False
+hard,4,beach,water,False
+hard,4,bridge,transportation,False
+hard,4,center,commercial,False
+hard,4,church,public service,True
+hard,4,commercial,commercial,False
+hard,4,dense residential,residential,False
+hard,4,desert,unutilized,False
+hard,4,farmland,agriculture,True
+hard,4,forest,agriculture,False
+hard,4,industrial,industrial,False
+hard,4,meadow,agriculture,True
+hard,4,medium residential,residential,False
+hard,4,mountain,unutilized,False
+hard,4,park,public service,True
+hard,4,parking,transportation,False
+hard,4,playground,public service,True
+hard,4,pond,water,True
+hard,4,port,transportation,True
+hard,4,railway station,transportation,False
+hard,4,resort,commercial,False
+hard,4,river,water,False
+hard,4,school,public service,True
+hard,4,sparse residential,residential,False
+hard,4,square,public service,False
+hard,4,stadium,public service,True
+hard,4,storage tanks,industrial,False
+hard,4,viaduct,transportation,False
+easy,4,airport,transportation,False
+easy,4,bare land,unutilized,True
+easy,4,baseball field,public service,False
+easy,4,beach,water,False
+easy,4,bridge,transportation,False
+easy,4,center,commercial,False
+easy,4,church,public service,False
+easy,4,commercial,commercial,False
+easy,4,dense residential,residential,True
+easy,4,desert,unutilized,True
+easy,4,farmland,agriculture,True
+easy,4,forest,agriculture,True
+easy,4,industrial,industrial,False
+easy,4,meadow,agriculture,True
+easy,4,medium residential,residential,True
+easy,4,mountain,unutilized,True
+easy,4,park,public service,False
+easy,4,parking,transportation,False
+easy,4,playground,public service,False
+easy,4,pond,water,False
+easy,4,port,transportation,False
+easy,4,railway station,transportation,False
+easy,4,resort,commercial,False
+easy,4,river,water,False
+easy,4,school,public service,False
+easy,4,sparse residential,residential,True
+easy,4,square,public service,False
+easy,4,stadium,public service,False
+easy,4,storage tanks,industrial,False
+easy,4,viaduct,transportation,False
+hard,5,airport,transportation,False
+hard,5,bare land,unutilized,False
+hard,5,baseball field,public service,True
+hard,5,beach,water,False
+hard,5,bridge,transportation,True
+hard,5,center,commercial,False
+hard,5,church,public service,False
+hard,5,commercial,commercial,False
+hard,5,dense residential,residential,False
+hard,5,desert,unutilized,True
+hard,5,farmland,agriculture,True
+hard,5,forest,agriculture,False
+hard,5,industrial,industrial,True
+hard,5,meadow,agriculture,True
+hard,5,medium residential,residential,False
+hard,5,mountain,unutilized,False
+hard,5,park,public service,False
+hard,5,parking,transportation,False
+hard,5,playground,public service,False
+hard,5,pond,water,False
+hard,5,port,transportation,False
+hard,5,railway station,transportation,False
+hard,5,resort,commercial,False
+hard,5,river,water,False
+hard,5,school,public service,True
+hard,5,sparse residential,residential,False
+hard,5,square,public service,True
+hard,5,stadium,public service,False
+hard,5,storage tanks,industrial,False
+hard,5,viaduct,transportation,True
+easy,5,airport,transportation,False
+easy,5,bare land,unutilized,False
+easy,5,baseball field,public service,True
+easy,5,beach,water,False
+easy,5,bridge,transportation,False
+easy,5,center,commercial,False
+easy,5,church,public service,True
+easy,5,commercial,commercial,False
+easy,5,dense residential,residential,False
+easy,5,desert,unutilized,False
+easy,5,farmland,agriculture,False
+easy,5,forest,agriculture,False
+easy,5,industrial,industrial,True
+easy,5,meadow,agriculture,False
+easy,5,medium residential,residential,False
+easy,5,mountain,unutilized,False
+easy,5,park,public service,True
+easy,5,parking,transportation,False
+easy,5,playground,public service,True
+easy,5,pond,water,False
+easy,5,port,transportation,False
+easy,5,railway station,transportation,False
+easy,5,resort,commercial,False
+easy,5,river,water,False
+easy,5,school,public service,True
+easy,5,sparse residential,residential,False
+easy,5,square,public service,True
+easy,5,stadium,public service,True
+easy,5,storage tanks,industrial,True
+easy,5,viaduct,transportation,False
+hard,6,airport,transportation,False
+hard,6,bare land,unutilized,False
+hard,6,baseball field,public service,False
+hard,6,beach,water,False
+hard,6,bridge,transportation,False
+hard,6,center,commercial,True
+hard,6,church,public service,False
+hard,6,commercial,commercial,False
+hard,6,dense residential,residential,False
+hard,6,desert,unutilized,True
+hard,6,farmland,agriculture,False
+hard,6,forest,agriculture,False
+hard,6,industrial,industrial,False
+hard,6,meadow,agriculture,True
+hard,6,medium residential,residential,True
+hard,6,mountain,unutilized,False
+hard,6,park,public service,True
+hard,6,parking,transportation,True
+hard,6,playground,public service,False
+hard,6,pond,water,True
+hard,6,port,transportation,False
+hard,6,railway station,transportation,False
+hard,6,resort,commercial,True
+hard,6,river,water,False
+hard,6,school,public service,False
+hard,6,sparse residential,residential,False
+hard,6,square,public service,False
+hard,6,stadium,public service,True
+hard,6,storage tanks,industrial,False
+hard,6,viaduct,transportation,False
+easy,6,airport,transportation,True
+easy,6,bare land,unutilized,False
+easy,6,baseball field,public service,False
+easy,6,beach,water,False
+easy,6,bridge,transportation,True
+easy,6,center,commercial,False
+easy,6,church,public service,False
+easy,6,commercial,commercial,False
+easy,6,dense residential,residential,True
+easy,6,desert,unutilized,False
+easy,6,farmland,agriculture,False
+easy,6,forest,agriculture,False
+easy,6,industrial,industrial,False
+easy,6,meadow,agriculture,False
+easy,6,medium residential,residential,True
+easy,6,mountain,unutilized,False
+easy,6,park,public service,False
+easy,6,parking,transportation,True
+easy,6,playground,public service,False
+easy,6,pond,water,False
+easy,6,port,transportation,True
+easy,6,railway station,transportation,True
+easy,6,resort,commercial,False
+easy,6,river,water,False
+easy,6,school,public service,False
+easy,6,sparse residential,residential,True
+easy,6,square,public service,False
+easy,6,stadium,public service,False
+easy,6,storage tanks,industrial,False
+easy,6,viaduct,transportation,True
+hard,7,airport,transportation,True
+hard,7,bare land,unutilized,False
+hard,7,baseball field,public service,False
+hard,7,beach,water,False
+hard,7,bridge,transportation,False
+hard,7,center,commercial,True
+hard,7,church,public service,False
+hard,7,commercial,commercial,True
+hard,7,dense residential,residential,False
+hard,7,desert,unutilized,True
+hard,7,farmland,agriculture,False
+hard,7,forest,agriculture,False
+hard,7,industrial,industrial,False
+hard,7,meadow,agriculture,True
+hard,7,medium residential,residential,False
+hard,7,mountain,unutilized,True
+hard,7,park,public service,False
+hard,7,parking,transportation,False
+hard,7,playground,public service,False
+hard,7,pond,water,False
+hard,7,port,transportation,False
+hard,7,railway station,transportation,True
+hard,7,resort,commercial,False
+hard,7,river,water,False
+hard,7,school,public service,False
+hard,7,sparse residential,residential,False
+hard,7,square,public service,False
+hard,7,stadium,public service,False
+hard,7,storage tanks,industrial,True
+hard,7,viaduct,transportation,True
+easy,7,airport,transportation,False
+easy,7,bare land,unutilized,True
+easy,7,baseball field,public service,False
+easy,7,beach,water,True
+easy,7,bridge,transportation,False
+easy,7,center,commercial,False
+easy,7,church,public service,False
+easy,7,commercial,commercial,False
+easy,7,dense residential,residential,False
+easy,7,desert,unutilized,True
+easy,7,farmland,agriculture,True
+easy,7,forest,agriculture,True
+easy,7,industrial,industrial,False
+easy,7,meadow,agriculture,True
+easy,7,medium residential,residential,False
+easy,7,mountain,unutilized,True
+easy,7,park,public service,False
+easy,7,parking,transportation,False
+easy,7,playground,public service,False
+easy,7,pond,water,True
+easy,7,port,transportation,False
+easy,7,railway station,transportation,False
+easy,7,resort,commercial,False
+easy,7,river,water,True
+easy,7,school,public service,False
+easy,7,sparse residential,residential,False
+easy,7,square,public service,False
+easy,7,stadium,public service,False
+easy,7,storage tanks,industrial,False
+easy,7,viaduct,transportation,False
+hard,8,airport,transportation,False
+hard,8,bare land,unutilized,False
+hard,8,baseball field,public service,False
+hard,8,beach,water,False
+hard,8,bridge,transportation,False
+hard,8,center,commercial,True
+hard,8,church,public service,False
+hard,8,commercial,commercial,False
+hard,8,dense residential,residential,True
+hard,8,desert,unutilized,False
+hard,8,farmland,agriculture,True
+hard,8,forest,agriculture,False
+hard,8,industrial,industrial,False
+hard,8,meadow,agriculture,False
+hard,8,medium residential,residential,False
+hard,8,mountain,unutilized,False
+hard,8,park,public service,False
+hard,8,parking,transportation,True
+hard,8,playground,public service,False
+hard,8,pond,water,True
+hard,8,port,transportation,False
+hard,8,railway station,transportation,True
+hard,8,resort,commercial,False
+hard,8,river,water,True
+hard,8,school,public service,True
+hard,8,sparse residential,residential,False
+hard,8,square,public service,False
+hard,8,stadium,public service,False
+hard,8,storage tanks,industrial,True
+hard,8,viaduct,transportation,False
+easy,8,airport,transportation,False
+easy,8,bare land,unutilized,False
+easy,8,baseball field,public service,False
+easy,8,beach,water,True
+easy,8,bridge,transportation,False
+easy,8,center,commercial,True
+easy,8,church,public service,False
+easy,8,commercial,commercial,True
+easy,8,dense residential,residential,True
+easy,8,desert,unutilized,False
+easy,8,farmland,agriculture,False
+easy,8,forest,agriculture,False
+easy,8,industrial,industrial,False
+easy,8,meadow,agriculture,False
+easy,8,medium residential,residential,True
+easy,8,mountain,unutilized,False
+easy,8,park,public service,False
+easy,8,parking,transportation,False
+easy,8,playground,public service,False
+easy,8,pond,water,True
+easy,8,port,transportation,False
+easy,8,railway station,transportation,False
+easy,8,resort,commercial,True
+easy,8,river,water,True
+easy,8,school,public service,False
+easy,8,sparse residential,residential,True
+easy,8,square,public service,False
+easy,8,stadium,public service,False
+easy,8,storage tanks,industrial,False
+easy,8,viaduct,transportation,False
+hard,9,airport,transportation,False
+hard,9,bare land,unutilized,False
+hard,9,baseball field,public service,False
+hard,9,beach,water,True
+hard,9,bridge,transportation,False
+hard,9,center,commercial,False
+hard,9,church,public service,False
+hard,9,commercial,commercial,False
+hard,9,dense residential,residential,False
+hard,9,desert,unutilized,True
+hard,9,farmland,agriculture,False
+hard,9,forest,agriculture,False
+hard,9,industrial,industrial,False
+hard,9,meadow,agriculture,False
+hard,9,medium residential,residential,False
+hard,9,mountain,unutilized,True
+hard,9,park,public service,False
+hard,9,parking,transportation,True
+hard,9,playground,public service,False
+hard,9,pond,water,False
+hard,9,port,transportation,True
+hard,9,railway station,transportation,False
+hard,9,resort,commercial,True
+hard,9,river,water,False
+hard,9,school,public service,True
+hard,9,sparse residential,residential,True
+hard,9,square,public service,True
+hard,9,stadium,public service,False
+hard,9,storage tanks,industrial,False
+hard,9,viaduct,transportation,False
+easy,9,airport,transportation,False
+easy,9,bare land,unutilized,True
+easy,9,baseball field,public service,False
+easy,9,beach,water,False
+easy,9,bridge,transportation,False
+easy,9,center,commercial,True
+easy,9,church,public service,False
+easy,9,commercial,commercial,True
+easy,9,dense residential,residential,False
+easy,9,desert,unutilized,True
+easy,9,farmland,agriculture,True
+easy,9,forest,agriculture,True
+easy,9,industrial,industrial,False
+easy,9,meadow,agriculture,True
+easy,9,medium residential,residential,False
+easy,9,mountain,unutilized,True
+easy,9,park,public service,False
+easy,9,parking,transportation,False
+easy,9,playground,public service,False
+easy,9,pond,water,False
+easy,9,port,transportation,False
+easy,9,railway station,transportation,False
+easy,9,resort,commercial,True
+easy,9,river,water,False
+easy,9,school,public service,False
+easy,9,sparse residential,residential,False
+easy,9,square,public service,False
+easy,9,stadium,public service,False
+easy,9,storage tanks,industrial,False
+easy,9,viaduct,transportation,False
+hard,10,airport,transportation,False
+hard,10,bare land,unutilized,False
+hard,10,baseball field,public service,True
+hard,10,beach,water,False
+hard,10,bridge,transportation,True
+hard,10,center,commercial,False
+hard,10,church,public service,False
+hard,10,commercial,commercial,True
+hard,10,dense residential,residential,False
+hard,10,desert,unutilized,True
+hard,10,farmland,agriculture,False
+hard,10,forest,agriculture,False
+hard,10,industrial,industrial,True
+hard,10,meadow,agriculture,False
+hard,10,medium residential,residential,False
+hard,10,mountain,unutilized,False
+hard,10,park,public service,False
+hard,10,parking,transportation,True
+hard,10,playground,public service,False
+hard,10,pond,water,False
+hard,10,port,transportation,True
+hard,10,railway station,transportation,False
+hard,10,resort,commercial,True
+hard,10,river,water,False
+hard,10,school,public service,False
+hard,10,sparse residential,residential,False
+hard,10,square,public service,False
+hard,10,stadium,public service,True
+hard,10,storage tanks,industrial,False
+hard,10,viaduct,transportation,False
+easy,10,airport,transportation,False
+easy,10,bare land,unutilized,False
+easy,10,baseball field,public service,False
+easy,10,beach,water,True
+easy,10,bridge,transportation,False
+easy,10,center,commercial,True
+easy,10,church,public service,False
+easy,10,commercial,commercial,True
+easy,10,dense residential,residential,False
+easy,10,desert,unutilized,False
+easy,10,farmland,agriculture,True
+easy,10,forest,agriculture,True
+easy,10,industrial,industrial,False
+easy,10,meadow,agriculture,True
+easy,10,medium residential,residential,False
+easy,10,mountain,unutilized,False
+easy,10,park,public service,False
+easy,10,parking,transportation,False
+easy,10,playground,public service,False
+easy,10,pond,water,True
+easy,10,port,transportation,False
+easy,10,railway station,transportation,False
+easy,10,resort,commercial,True
+easy,10,river,water,True
+easy,10,school,public service,False
+easy,10,sparse residential,residential,False
+easy,10,square,public service,False
+easy,10,stadium,public service,False
+easy,10,storage tanks,industrial,False
+easy,10,viaduct,transportation,False
+hard,11,airport,transportation,True
+hard,11,bare land,unutilized,False
+hard,11,baseball field,public service,False
+hard,11,beach,water,False
+hard,11,bridge,transportation,False
+hard,11,center,commercial,False
+hard,11,church,public service,False
+hard,11,commercial,commercial,True
+hard,11,dense residential,residential,False
+hard,11,desert,unutilized,True
+hard,11,farmland,agriculture,False
+hard,11,forest,agriculture,True
+hard,11,industrial,industrial,True
+hard,11,meadow,agriculture,True
+hard,11,medium residential,residential,False
+hard,11,mountain,unutilized,False
+hard,11,park,public service,False
+hard,11,parking,transportation,False
+hard,11,playground,public service,False
+hard,11,pond,water,True
+hard,11,port,transportation,False
+hard,11,railway station,transportation,True
+hard,11,resort,commercial,True
+hard,11,river,water,False
+hard,11,school,public service,False
+hard,11,sparse residential,residential,False
+hard,11,square,public service,False
+hard,11,stadium,public service,False
+hard,11,storage tanks,industrial,False
+hard,11,viaduct,transportation,False
+easy,11,airport,transportation,True
+easy,11,bare land,unutilized,True
+easy,11,baseball field,public service,False
+easy,11,beach,water,False
+easy,11,bridge,transportation,True
+easy,11,center,commercial,False
+easy,11,church,public service,False
+easy,11,commercial,commercial,False
+easy,11,dense residential,residential,False
+easy,11,desert,unutilized,True
+easy,11,farmland,agriculture,False
+easy,11,forest,agriculture,False
+easy,11,industrial,industrial,False
+easy,11,meadow,agriculture,False
+easy,11,medium residential,residential,False
+easy,11,mountain,unutilized,True
+easy,11,park,public service,False
+easy,11,parking,transportation,True
+easy,11,playground,public service,False
+easy,11,pond,water,False
+easy,11,port,transportation,True
+easy,11,railway station,transportation,True
+easy,11,resort,commercial,False
+easy,11,river,water,False
+easy,11,school,public service,False
+easy,11,sparse residential,residential,False
+easy,11,square,public service,False
+easy,11,stadium,public service,False
+easy,11,storage tanks,industrial,False
+easy,11,viaduct,transportation,True
+hard,12,airport,transportation,False
+hard,12,bare land,unutilized,True
+hard,12,baseball field,public service,False
+hard,12,beach,water,False
+hard,12,bridge,transportation,False
+hard,12,center,commercial,False
+hard,12,church,public service,True
+hard,12,commercial,commercial,False
+hard,12,dense residential,residential,False
+hard,12,desert,unutilized,False
+hard,12,farmland,agriculture,False
+hard,12,forest,agriculture,False
+hard,12,industrial,industrial,False
+hard,12,meadow,agriculture,True
+hard,12,medium residential,residential,False
+hard,12,mountain,unutilized,False
+hard,12,park,public service,False
+hard,12,parking,transportation,True
+hard,12,playground,public service,True
+hard,12,pond,water,True
+hard,12,port,transportation,True
+hard,12,railway station,transportation,False
+hard,12,resort,commercial,True
+hard,12,river,water,True
+hard,12,school,public service,False
+hard,12,sparse residential,residential,False
+hard,12,square,public service,False
+hard,12,stadium,public service,False
+hard,12,storage tanks,industrial,False
+hard,12,viaduct,transportation,False
+easy,12,airport,transportation,True
+easy,12,bare land,unutilized,False
+easy,12,baseball field,public service,False
+easy,12,beach,water,False
+easy,12,bridge,transportation,True
+easy,12,center,commercial,False
+easy,12,church,public service,False
+easy,12,commercial,commercial,False
+easy,12,dense residential,residential,False
+easy,12,desert,unutilized,False
+easy,12,farmland,agriculture,True
+easy,12,forest,agriculture,True
+easy,12,industrial,industrial,False
+easy,12,meadow,agriculture,True
+easy,12,medium residential,residential,False
+easy,12,mountain,unutilized,False
+easy,12,park,public service,False
+easy,12,parking,transportation,True
+easy,12,playground,public service,False
+easy,12,pond,water,False
+easy,12,port,transportation,True
+easy,12,railway station,transportation,True
+easy,12,resort,commercial,False
+easy,12,river,water,False
+easy,12,school,public service,False
+easy,12,sparse residential,residential,False
+easy,12,square,public service,False
+easy,12,stadium,public service,False
+easy,12,storage tanks,industrial,False
+easy,12,viaduct,transportation,True

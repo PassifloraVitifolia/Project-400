@@ -16,7 +16,7 @@ Rules for adding a baseline (a model, a score or a method) to this repo, and the
 ## 3. Bias checks
 - **Leakage:** check whether the test images are in the model's training data, and record the result.
 - **Class balance:** report macro accuracy when the classes are unbalanced.
-- **No test peeking:** thresholds, temperatures and all other choices are made on `val` only.
+- **No test peeking:** all exploration and choices (rules, scores, thresholds, temperatures, hyperparameters such as CSLS k) are made on the development split `train` (used as development set; nothing is trained). Each B step's frozen claims are confirmed once on `val`. `test` is used only for the final evaluation (see FINDINGS P5).
 - **Same inputs for all:** the same split, prompts and class names for every compared method.
 - **Metric code:** use scikit-learn where possible; otherwise test the code on a toy example with a known answer.
 - **Order:** embeddings, labels and predictions must share the same image order (always load data through `data/`).

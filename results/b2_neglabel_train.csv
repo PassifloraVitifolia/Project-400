@@ -1,0 +1,729 @@
+model,setting,seed,n,score,AUROC,FPR95
+clip,easy,0,1,NegLabel,0.9146214285714285,0.63
+clip,easy,0,2,NegLabel,0.9283928571428571,0.52
+clip,easy,0,5,NegLabel,0.9426642857142857,0.475
+clip,easy,0,10,NegLabel,0.944492857142857,0.455
+clip,easy,0,20,NegLabel,0.9405964285714284,0.48
+clip,easy,0,50,NegLabel,0.9405357142857143,0.51
+clip,easy,0,140,NegLabel,0.9408285714285715,0.5
+clip,easy,0,1,NegLabel + RS prompt,0.9028428571428573,0.605
+clip,easy,0,2,NegLabel + RS prompt,0.9150714285714285,0.615
+clip,easy,0,5,NegLabel + RS prompt,0.9288928571428571,0.56
+clip,easy,0,10,NegLabel + RS prompt,0.9309071428571428,0.445
+clip,easy,0,20,NegLabel + RS prompt,0.9323428571428571,0.43
+clip,easy,0,50,NegLabel + RS prompt,0.9344357142857144,0.41
+clip,easy,0,140,NegLabel + RS prompt,0.9349500000000001,0.4
+clip,easy,1,1,NegLabel,0.8085785714285714,0.79
+clip,easy,1,2,NegLabel,0.8336214285714286,0.695
+clip,easy,1,5,NegLabel,0.8392999999999999,0.74
+clip,easy,1,10,NegLabel,0.8412142857142857,0.725
+clip,easy,1,20,NegLabel,0.8395107142857143,0.76
+clip,easy,1,50,NegLabel,0.8400785714285715,0.77
+clip,easy,1,140,NegLabel,0.8437857142857141,0.8
+clip,easy,1,1,NegLabel + RS prompt,0.8495071428571428,0.605
+clip,easy,1,2,NegLabel + RS prompt,0.8643071428571428,0.635
+clip,easy,1,5,NegLabel + RS prompt,0.88165,0.555
+clip,easy,1,10,NegLabel + RS prompt,0.8866714285714286,0.565
+clip,easy,1,20,NegLabel + RS prompt,0.8836214285714287,0.57
+clip,easy,1,50,NegLabel + RS prompt,0.8780714285714286,0.58
+clip,easy,1,140,NegLabel + RS prompt,0.8794642857142857,0.59
+clip,easy,2,1,NegLabel,0.7822071428571429,0.675
+clip,easy,2,2,NegLabel,0.7728142857142857,0.72
+clip,easy,2,5,NegLabel,0.8165285714285714,0.66
+clip,easy,2,10,NegLabel,0.8145,0.645
+clip,easy,2,20,NegLabel,0.8172285714285714,0.66
+clip,easy,2,50,NegLabel,0.8191142857142857,0.675
+clip,easy,2,140,NegLabel,0.8190999999999999,0.685
+clip,easy,2,1,NegLabel + RS prompt,0.82565,0.755
+clip,easy,2,2,NegLabel + RS prompt,0.8530571428571428,0.795
+clip,easy,2,5,NegLabel + RS prompt,0.8595428571428572,0.805
+clip,easy,2,10,NegLabel + RS prompt,0.8667857142857143,0.73
+clip,easy,2,20,NegLabel + RS prompt,0.8724428571428572,0.715
+clip,easy,2,50,NegLabel + RS prompt,0.8737857142857143,0.69
+clip,easy,2,140,NegLabel + RS prompt,0.8731285714285716,0.7
+clip,easy,3,1,NegLabel,0.6468785714285714,0.885
+clip,easy,3,2,NegLabel,0.6458928571428572,0.935
+clip,easy,3,5,NegLabel,0.6551,0.905
+clip,easy,3,10,NegLabel,0.6611642857142856,0.89
+clip,easy,3,20,NegLabel,0.6610964285714285,0.905
+clip,easy,3,50,NegLabel,0.6639285714285714,0.9
+clip,easy,3,140,NegLabel,0.6640571428571429,0.9
+clip,easy,3,1,NegLabel + RS prompt,0.7179785714285715,0.915
+clip,easy,3,2,NegLabel + RS prompt,0.7121071428571428,0.95
+clip,easy,3,5,NegLabel + RS prompt,0.7294214285714287,0.925
+clip,easy,3,10,NegLabel + RS prompt,0.7340285714285715,0.935
+clip,easy,3,20,NegLabel + RS prompt,0.7273428571428571,0.915
+clip,easy,3,50,NegLabel + RS prompt,0.7202071428571428,0.935
+clip,easy,3,140,NegLabel + RS prompt,0.7215642857142858,0.925
+clip,easy,4,1,NegLabel,0.88035,0.465
+clip,easy,4,2,NegLabel,0.9046214285714285,0.49
+clip,easy,4,5,NegLabel,0.9128714285714286,0.435
+clip,easy,4,10,NegLabel,0.9211,0.38
+clip,easy,4,20,NegLabel,0.9241071428571428,0.39
+clip,easy,4,50,NegLabel,0.9249714285714286,0.39
+clip,easy,4,140,NegLabel,0.9242928571428571,0.4
+clip,easy,4,1,NegLabel + RS prompt,0.88155,0.53
+clip,easy,4,2,NegLabel + RS prompt,0.8969999999999999,0.45
+clip,easy,4,5,NegLabel + RS prompt,0.9066214285714287,0.445
+clip,easy,4,10,NegLabel + RS prompt,0.9203142857142856,0.41
+clip,easy,4,20,NegLabel + RS prompt,0.92,0.405
+clip,easy,4,50,NegLabel + RS prompt,0.9192928571428571,0.4
+clip,easy,4,140,NegLabel + RS prompt,0.9202071428571428,0.4
+clip,easy,5,1,NegLabel,0.94695,0.245
+clip,easy,5,2,NegLabel,0.9630857142857143,0.235
+clip,easy,5,5,NegLabel,0.9804857142857143,0.155
+clip,easy,5,10,NegLabel,0.9817142857142857,0.15
+clip,easy,5,20,NegLabel,0.9823357142857143,0.14
+clip,easy,5,50,NegLabel,0.98185,0.175
+clip,easy,5,140,NegLabel,0.9818357142857144,0.2
+clip,easy,5,1,NegLabel + RS prompt,0.94235,0.375
+clip,easy,5,2,NegLabel + RS prompt,0.9581714285714286,0.29
+clip,easy,5,5,NegLabel + RS prompt,0.9659071428571429,0.33
+clip,easy,5,10,NegLabel + RS prompt,0.9687,0.27
+clip,easy,5,20,NegLabel + RS prompt,0.9705785714285714,0.26
+clip,easy,5,50,NegLabel + RS prompt,0.9717285714285716,0.28
+clip,easy,5,140,NegLabel + RS prompt,0.9709571428571429,0.375
+clip,easy,6,1,NegLabel,0.7407857142857143,0.85
+clip,easy,6,2,NegLabel,0.7630928571428571,0.805
+clip,easy,6,5,NegLabel,0.7744,0.82
+clip,easy,6,10,NegLabel,0.7715071428571428,0.825
+clip,easy,6,20,NegLabel,0.7724214285714286,0.845
+clip,easy,6,50,NegLabel,0.7671214285714287,0.835
+clip,easy,6,140,NegLabel,0.7640571428571428,0.84
+clip,easy,6,1,NegLabel + RS prompt,0.8268785714285716,0.745
+clip,easy,6,2,NegLabel + RS prompt,0.8493642857142857,0.705
+clip,easy,6,5,NegLabel + RS prompt,0.8631928571428572,0.75
+clip,easy,6,10,NegLabel + RS prompt,0.8610214285714286,0.715
+clip,easy,6,20,NegLabel + RS prompt,0.8626285714285714,0.685
+clip,easy,6,50,NegLabel + RS prompt,0.8606214285714286,0.66
+clip,easy,6,140,NegLabel + RS prompt,0.8636928571428572,0.66
+clip,easy,7,1,NegLabel,0.7449642857142857,0.795
+clip,easy,7,2,NegLabel,0.7421571428571427,0.8
+clip,easy,7,5,NegLabel,0.7841,0.765
+clip,easy,7,10,NegLabel,0.7807785714285714,0.755
+clip,easy,7,20,NegLabel,0.7827321428571428,0.79
+clip,easy,7,50,NegLabel,0.7836357142857142,0.785
+clip,easy,7,140,NegLabel,0.7818142857142857,0.8
+clip,easy,7,1,NegLabel + RS prompt,0.7924142857142857,0.855
+clip,easy,7,2,NegLabel + RS prompt,0.8189500000000001,0.86
+clip,easy,7,5,NegLabel + RS prompt,0.8236428571428571,0.86
+clip,easy,7,10,NegLabel + RS prompt,0.8315214285714285,0.815
+clip,easy,7,20,NegLabel + RS prompt,0.8327857142857142,0.81
+clip,easy,7,50,NegLabel + RS prompt,0.8331428571428572,0.805
+clip,easy,7,140,NegLabel + RS prompt,0.8310714285714286,0.8
+clip,easy,8,1,NegLabel,0.8344071428571429,0.48
+clip,easy,8,2,NegLabel,0.8299928571428571,0.485
+clip,easy,8,5,NegLabel,0.8553428571428572,0.425
+clip,easy,8,10,NegLabel,0.8547142857142858,0.41
+clip,easy,8,20,NegLabel,0.8610428571428571,0.4
+clip,easy,8,50,NegLabel,0.8624357142857142,0.4
+clip,easy,8,140,NegLabel,0.8631357142857143,0.4
+clip,easy,8,1,NegLabel + RS prompt,0.9086142857142857,0.48
+clip,easy,8,2,NegLabel + RS prompt,0.9323357142857142,0.385
+clip,easy,8,5,NegLabel + RS prompt,0.9442357142857143,0.4
+clip,easy,8,10,NegLabel + RS prompt,0.9494142857142857,0.355
+clip,easy,8,20,NegLabel + RS prompt,0.953542857142857,0.375
+clip,easy,8,50,NegLabel + RS prompt,0.9552642857142857,0.385
+clip,easy,8,140,NegLabel + RS prompt,0.9568357142857142,0.4
+clip,easy,9,1,NegLabel,0.7852071428571428,0.775
+clip,easy,9,2,NegLabel,0.8001,0.72
+clip,easy,9,5,NegLabel,0.8150785714285713,0.74
+clip,easy,9,10,NegLabel,0.8161642857142857,0.725
+clip,easy,9,20,NegLabel,0.8188357142857143,0.73
+clip,easy,9,50,NegLabel,0.8164642857142856,0.73
+clip,easy,9,140,NegLabel,0.8183357142857142,0.71
+clip,easy,9,1,NegLabel + RS prompt,0.8549357142857144,0.645
+clip,easy,9,2,NegLabel + RS prompt,0.8784071428571429,0.65
+clip,easy,9,5,NegLabel + RS prompt,0.895892857142857,0.69
+clip,easy,9,10,NegLabel + RS prompt,0.8936,0.585
+clip,easy,9,20,NegLabel + RS prompt,0.8985928571428572,0.56
+clip,easy,9,50,NegLabel + RS prompt,0.8973857142857143,0.525
+clip,easy,9,140,NegLabel + RS prompt,0.9001857142857143,0.5
+clip,easy,10,1,NegLabel,0.9422642857142857,0.37
+clip,easy,10,2,NegLabel,0.9531285714285715,0.34
+clip,easy,10,5,NegLabel,0.9616785714285714,0.345
+clip,easy,10,10,NegLabel,0.9651857142857143,0.295
+clip,easy,10,20,NegLabel,0.9662999999999999,0.325
+clip,easy,10,50,NegLabel,0.9682,0.345
+clip,easy,10,140,NegLabel,0.9697428571428571,0.39
+clip,easy,10,1,NegLabel + RS prompt,0.948642857142857,0.27
+clip,easy,10,2,NegLabel + RS prompt,0.9617642857142857,0.295
+clip,easy,10,5,NegLabel + RS prompt,0.9745642857142857,0.21
+clip,easy,10,10,NegLabel + RS prompt,0.97445,0.19
+clip,easy,10,20,NegLabel + RS prompt,0.9757642857142858,0.215
+clip,easy,10,50,NegLabel + RS prompt,0.9762214285714285,0.21
+clip,easy,10,140,NegLabel + RS prompt,0.9755714285714285,0.2
+clip,easy,11,1,NegLabel,0.8372142857142857,0.67
+clip,easy,11,2,NegLabel,0.8590928571428571,0.7
+clip,easy,11,5,NegLabel,0.8832714285714286,0.645
+clip,easy,11,10,NegLabel,0.88645,0.63
+clip,easy,11,20,NegLabel,0.88595,0.655
+clip,easy,11,50,NegLabel,0.8863357142857143,0.635
+clip,easy,11,140,NegLabel,0.8884428571428572,0.65
+clip,easy,11,1,NegLabel + RS prompt,0.8286,0.695
+clip,easy,11,2,NegLabel + RS prompt,0.8483785714285714,0.72
+clip,easy,11,5,NegLabel + RS prompt,0.8551071428571428,0.675
+clip,easy,11,10,NegLabel + RS prompt,0.8691357142857143,0.595
+clip,easy,11,20,NegLabel + RS prompt,0.8709857142857143,0.55
+clip,easy,11,50,NegLabel + RS prompt,0.8715142857142858,0.535
+clip,easy,11,140,NegLabel + RS prompt,0.8707071428571428,0.505
+clip,easy,12,1,NegLabel,0.7991428571428572,0.6
+clip,easy,12,2,NegLabel,0.8033357142857143,0.62
+clip,easy,12,5,NegLabel,0.8268214285714286,0.54
+clip,easy,12,10,NegLabel,0.8272214285714286,0.52
+clip,easy,12,20,NegLabel,0.8335571428571429,0.5
+clip,easy,12,50,NegLabel,0.8355214285714285,0.5
+clip,easy,12,140,NegLabel,0.8360571428571428,0.5
+clip,easy,12,1,NegLabel + RS prompt,0.8766642857142857,0.65
+clip,easy,12,2,NegLabel + RS prompt,0.9026642857142856,0.535
+clip,easy,12,5,NegLabel + RS prompt,0.91455,0.5
+clip,easy,12,10,NegLabel + RS prompt,0.9204142857142857,0.51
+clip,easy,12,20,NegLabel + RS prompt,0.9235714285714287,0.5
+clip,easy,12,50,NegLabel + RS prompt,0.9249857142857143,0.5
+clip,easy,12,140,NegLabel + RS prompt,0.9250571428571428,0.5
+clip,hard,0,1,NegLabel,0.6402571428571429,0.89
+clip,hard,0,2,NegLabel,0.6227571428571428,0.925
+clip,hard,0,5,NegLabel,0.6336857142857143,0.895
+clip,hard,0,10,NegLabel,0.6338142857142858,0.895
+clip,hard,0,20,NegLabel,0.6327285714285713,0.9
+clip,hard,0,50,NegLabel,0.630742857142857,0.9
+clip,hard,0,140,NegLabel,0.6339642857142858,0.9
+clip,hard,0,1,NegLabel + RS prompt,0.58685,0.94
+clip,hard,0,2,NegLabel + RS prompt,0.571,0.945
+clip,hard,0,5,NegLabel + RS prompt,0.591,0.91
+clip,hard,0,10,NegLabel + RS prompt,0.5956357142857143,0.935
+clip,hard,0,20,NegLabel + RS prompt,0.5977857142857143,0.905
+clip,hard,0,50,NegLabel + RS prompt,0.5992357142857143,0.9
+clip,hard,0,140,NegLabel + RS prompt,0.6059857142857143,0.9
+clip,hard,1,1,NegLabel,0.6925714285714285,0.76
+clip,hard,1,2,NegLabel,0.6942857142857144,0.76
+clip,hard,1,5,NegLabel,0.7148928571428572,0.72
+clip,hard,1,10,NegLabel,0.7168285714285714,0.71
+clip,hard,1,20,NegLabel,0.723625,0.7
+clip,hard,1,50,NegLabel,0.7188571428571429,0.7
+clip,hard,1,140,NegLabel,0.7243357142857143,0.7
+clip,hard,1,1,NegLabel + RS prompt,0.7688928571428572,0.785
+clip,hard,1,2,NegLabel + RS prompt,0.7860785714285714,0.795
+clip,hard,1,5,NegLabel + RS prompt,0.7948928571428571,0.755
+clip,hard,1,10,NegLabel + RS prompt,0.7866357142857143,0.75
+clip,hard,1,20,NegLabel + RS prompt,0.7903571428571429,0.705
+clip,hard,1,50,NegLabel + RS prompt,0.7886285714285715,0.7
+clip,hard,1,140,NegLabel + RS prompt,0.7886571428571428,0.7
+clip,hard,2,1,NegLabel,0.6741928571428573,0.835
+clip,hard,2,2,NegLabel,0.6663535714285713,0.84
+clip,hard,2,5,NegLabel,0.6907428571428572,0.785
+clip,hard,2,10,NegLabel,0.6766214285714285,0.795
+clip,hard,2,20,NegLabel,0.6820214285714286,0.795
+clip,hard,2,50,NegLabel,0.6829642857142857,0.8
+clip,hard,2,140,NegLabel,0.6856714285714285,0.8
+clip,hard,2,1,NegLabel + RS prompt,0.7593285714285714,0.755
+clip,hard,2,2,NegLabel + RS prompt,0.7491000000000001,0.84
+clip,hard,2,5,NegLabel + RS prompt,0.7795785714285715,0.755
+clip,hard,2,10,NegLabel + RS prompt,0.7761357142857144,0.735
+clip,hard,2,20,NegLabel + RS prompt,0.7803214285714286,0.695
+clip,hard,2,50,NegLabel + RS prompt,0.7789071428571428,0.69
+clip,hard,2,140,NegLabel + RS prompt,0.7800571428571429,0.7
+clip,hard,3,1,NegLabel,0.6184785714285714,0.905
+clip,hard,3,2,NegLabel,0.6382428571428572,0.89
+clip,hard,3,5,NegLabel,0.6406928571428572,0.865
+clip,hard,3,10,NegLabel,0.64425,0.88
+clip,hard,3,20,NegLabel,0.6380607142857143,0.895
+clip,hard,3,50,NegLabel,0.6385142857142857,0.89
+clip,hard,3,140,NegLabel,0.638357142857143,0.9
+clip,hard,3,1,NegLabel + RS prompt,0.6550571428571429,0.91
+clip,hard,3,2,NegLabel + RS prompt,0.6688071428571429,0.875
+clip,hard,3,5,NegLabel + RS prompt,0.6618857142857143,0.845
+clip,hard,3,10,NegLabel + RS prompt,0.6639714285714287,0.855
+clip,hard,3,20,NegLabel + RS prompt,0.660607142857143,0.85
+clip,hard,3,50,NegLabel + RS prompt,0.6613,0.815
+clip,hard,3,140,NegLabel + RS prompt,0.6583642857142857,0.815
+clip,hard,4,1,NegLabel,0.7417428571428571,0.875
+clip,hard,4,2,NegLabel,0.7256357142857144,0.86
+clip,hard,4,5,NegLabel,0.753842857142857,0.885
+clip,hard,4,10,NegLabel,0.7468428571428571,0.845
+clip,hard,4,20,NegLabel,0.7477285714285714,0.87
+clip,hard,4,50,NegLabel,0.7443214285714285,0.875
+clip,hard,4,140,NegLabel,0.7511,0.865
+clip,hard,4,1,NegLabel + RS prompt,0.7724357142857143,0.84
+clip,hard,4,2,NegLabel + RS prompt,0.7775214285714285,0.87
+clip,hard,4,5,NegLabel + RS prompt,0.7982142857142858,0.84
+clip,hard,4,10,NegLabel + RS prompt,0.80125,0.795
+clip,hard,4,20,NegLabel + RS prompt,0.8025642857142856,0.8
+clip,hard,4,50,NegLabel + RS prompt,0.8054285714285715,0.815
+clip,hard,4,140,NegLabel + RS prompt,0.8096642857142857,0.8
+clip,hard,5,1,NegLabel,0.6038142857142856,0.89
+clip,hard,5,2,NegLabel,0.59355,0.89
+clip,hard,5,5,NegLabel,0.6049107142857143,0.895
+clip,hard,5,10,NegLabel,0.6121857142857143,0.9
+clip,hard,5,20,NegLabel,0.61085,0.9
+clip,hard,5,50,NegLabel,0.6128,0.9
+clip,hard,5,140,NegLabel,0.6126642857142857,0.9
+clip,hard,5,1,NegLabel + RS prompt,0.6961785714285715,0.905
+clip,hard,5,2,NegLabel + RS prompt,0.6812857142857143,0.84
+clip,hard,5,5,NegLabel + RS prompt,0.6948428571428572,0.875
+clip,hard,5,10,NegLabel + RS prompt,0.6980571428571428,0.865
+clip,hard,5,20,NegLabel + RS prompt,0.6978928571428571,0.885
+clip,hard,5,50,NegLabel + RS prompt,0.6995857142857143,0.895
+clip,hard,5,140,NegLabel + RS prompt,0.7044285714285715,0.9
+clip,hard,6,1,NegLabel,0.5038142857142857,0.995
+clip,hard,6,2,NegLabel,0.4736285714285714,1.0
+clip,hard,6,5,NegLabel,0.4678999999999999,1.0
+clip,hard,6,10,NegLabel,0.47232857142857143,1.0
+clip,hard,6,20,NegLabel,0.4784142857142857,1.0
+clip,hard,6,50,NegLabel,0.4835,1.0
+clip,hard,6,140,NegLabel,0.48139285714285707,1.0
+clip,hard,6,1,NegLabel + RS prompt,0.62425,0.9
+clip,hard,6,2,NegLabel + RS prompt,0.6024928571428572,0.94
+clip,hard,6,5,NegLabel + RS prompt,0.6217607142857143,0.91
+clip,hard,6,10,NegLabel + RS prompt,0.6279571428571429,0.92
+clip,hard,6,20,NegLabel + RS prompt,0.6283000000000001,0.91
+clip,hard,6,50,NegLabel + RS prompt,0.6278142857142858,0.905
+clip,hard,6,140,NegLabel + RS prompt,0.6266,0.9
+clip,hard,7,1,NegLabel,0.5642428571428572,0.945
+clip,hard,7,2,NegLabel,0.5364500000000001,0.94
+clip,hard,7,5,NegLabel,0.5436571428571428,0.985
+clip,hard,7,10,NegLabel,0.5544071428571429,0.945
+clip,hard,7,20,NegLabel,0.5547071428571428,0.97
+clip,hard,7,50,NegLabel,0.5584071428571429,0.96
+clip,hard,7,140,NegLabel,0.5533285714285714,0.97
+clip,hard,7,1,NegLabel + RS prompt,0.6666428571428572,0.94
+clip,hard,7,2,NegLabel + RS prompt,0.64315,0.975
+clip,hard,7,5,NegLabel + RS prompt,0.6509,0.955
+clip,hard,7,10,NegLabel + RS prompt,0.6541857142857143,0.965
+clip,hard,7,20,NegLabel + RS prompt,0.6564785714285715,0.965
+clip,hard,7,50,NegLabel + RS prompt,0.6589071428571429,1.0
+clip,hard,7,140,NegLabel + RS prompt,0.6535642857142857,1.0
+clip,hard,8,1,NegLabel,0.51945,0.905
+clip,hard,8,2,NegLabel,0.5101857142857142,0.915
+clip,hard,8,5,NegLabel,0.5218785714285714,0.895
+clip,hard,8,10,NegLabel,0.5145642857142857,0.89
+clip,hard,8,20,NegLabel,0.5108214285714285,0.895
+clip,hard,8,50,NegLabel,0.5123642857142857,0.9
+clip,hard,8,140,NegLabel,0.5163857142857142,0.9
+clip,hard,8,1,NegLabel + RS prompt,0.6061642857142857,0.93
+clip,hard,8,2,NegLabel + RS prompt,0.6000142857142858,0.955
+clip,hard,8,5,NegLabel + RS prompt,0.6250928571428571,0.925
+clip,hard,8,10,NegLabel + RS prompt,0.6316428571428572,0.925
+clip,hard,8,20,NegLabel + RS prompt,0.6340714285714286,0.9
+clip,hard,8,50,NegLabel + RS prompt,0.6370428571428571,0.9
+clip,hard,8,140,NegLabel + RS prompt,0.6445642857142857,0.9
+clip,hard,9,1,NegLabel,0.56365,0.89
+clip,hard,9,2,NegLabel,0.5345857142857142,0.885
+clip,hard,9,5,NegLabel,0.5461785714285714,0.885
+clip,hard,9,10,NegLabel,0.5452928571428571,0.89
+clip,hard,9,20,NegLabel,0.5420142857142857,0.895
+clip,hard,9,50,NegLabel,0.5432071428571429,0.9
+clip,hard,9,140,NegLabel,0.5516214285714286,0.9
+clip,hard,9,1,NegLabel + RS prompt,0.6461142857142856,0.92
+clip,hard,9,2,NegLabel + RS prompt,0.6419142857142857,0.9
+clip,hard,9,5,NegLabel + RS prompt,0.6556428571428572,0.855
+clip,hard,9,10,NegLabel + RS prompt,0.6616428571428572,0.86
+clip,hard,9,20,NegLabel + RS prompt,0.6566785714285714,0.855
+clip,hard,9,50,NegLabel + RS prompt,0.6538142857142857,0.87
+clip,hard,9,140,NegLabel + RS prompt,0.6557714285714287,0.89
+clip,hard,10,1,NegLabel,0.6278071428571429,0.865
+clip,hard,10,2,NegLabel,0.6337142857142857,0.875
+clip,hard,10,5,NegLabel,0.6401571428571429,0.885
+clip,hard,10,10,NegLabel,0.6388928571428572,0.89
+clip,hard,10,20,NegLabel,0.6423071428571429,0.9
+clip,hard,10,50,NegLabel,0.6379642857142858,0.9
+clip,hard,10,140,NegLabel,0.6345928571428572,0.9
+clip,hard,10,1,NegLabel + RS prompt,0.6980142857142857,0.855
+clip,hard,10,2,NegLabel + RS prompt,0.6990642857142857,0.875
+clip,hard,10,5,NegLabel + RS prompt,0.70895,0.805
+clip,hard,10,10,NegLabel + RS prompt,0.7116,0.815
+clip,hard,10,20,NegLabel + RS prompt,0.7104999999999999,0.84
+clip,hard,10,50,NegLabel + RS prompt,0.7112857142857143,0.795
+clip,hard,10,140,NegLabel + RS prompt,0.7097,0.8
+clip,hard,11,1,NegLabel,0.4864214285714285,0.945
+clip,hard,11,2,NegLabel,0.5012428571428571,0.92
+clip,hard,11,5,NegLabel,0.49395,0.9
+clip,hard,11,10,NegLabel,0.4894428571428572,0.9
+clip,hard,11,20,NegLabel,0.49445714285714293,0.9
+clip,hard,11,50,NegLabel,0.4967285714285714,0.9
+clip,hard,11,140,NegLabel,0.49934999999999996,0.9
+clip,hard,11,1,NegLabel + RS prompt,0.5518285714285714,0.9
+clip,hard,11,2,NegLabel + RS prompt,0.5422571428571429,0.895
+clip,hard,11,5,NegLabel + RS prompt,0.5492142857142858,0.875
+clip,hard,11,10,NegLabel + RS prompt,0.5514857142857144,0.895
+clip,hard,11,20,NegLabel + RS prompt,0.5546428571428571,0.895
+clip,hard,11,50,NegLabel + RS prompt,0.5555285714285714,0.9
+clip,hard,11,140,NegLabel + RS prompt,0.5573428571428571,0.9
+clip,hard,12,1,NegLabel,0.6764285714285714,0.78
+clip,hard,12,2,NegLabel,0.6927714285714286,0.705
+clip,hard,12,5,NegLabel,0.6843999999999999,0.7
+clip,hard,12,10,NegLabel,0.6880428571428572,0.69
+clip,hard,12,20,NegLabel,0.6856,0.685
+clip,hard,12,50,NegLabel,0.6842785714285714,0.7
+clip,hard,12,140,NegLabel,0.6866642857142856,0.7
+clip,hard,12,1,NegLabel + RS prompt,0.7187857142857144,0.795
+clip,hard,12,2,NegLabel + RS prompt,0.7411214285714285,0.755
+clip,hard,12,5,NegLabel + RS prompt,0.7419857142857144,0.71
+clip,hard,12,10,NegLabel + RS prompt,0.7477499999999999,0.72
+clip,hard,12,20,NegLabel + RS prompt,0.7415714285714285,0.705
+clip,hard,12,50,NegLabel + RS prompt,0.7378928571428571,0.69
+clip,hard,12,140,NegLabel + RS prompt,0.7398714285714285,0.7
+remoteclip,easy,0,1,NegLabel,0.9282071428571429,0.395
+remoteclip,easy,0,2,NegLabel,0.9576285714285713,0.255
+remoteclip,easy,0,5,NegLabel,0.9768785714285715,0.17
+remoteclip,easy,0,10,NegLabel,0.9797142857142858,0.165
+remoteclip,easy,0,20,NegLabel,0.9822142857142857,0.16
+remoteclip,easy,0,50,NegLabel,0.9834999999999999,0.17
+remoteclip,easy,0,140,NegLabel,0.9822571428571428,0.19
+remoteclip,easy,0,1,NegLabel + RS prompt,0.9280785714285715,0.345
+remoteclip,easy,0,2,NegLabel + RS prompt,0.9649214285714285,0.205
+remoteclip,easy,0,5,NegLabel + RS prompt,0.9839857142857142,0.095
+remoteclip,easy,0,10,NegLabel + RS prompt,0.9876857142857143,0.1
+remoteclip,easy,0,20,NegLabel + RS prompt,0.9911714285714286,0.07
+remoteclip,easy,0,50,NegLabel + RS prompt,0.9926428571428572,0.055
+remoteclip,easy,0,140,NegLabel + RS prompt,0.9930571428571429,0.075
+remoteclip,easy,1,1,NegLabel,0.9184642857142857,0.465
+remoteclip,easy,1,2,NegLabel,0.9470357142857142,0.275
+remoteclip,easy,1,5,NegLabel,0.9764714285714287,0.17
+remoteclip,easy,1,10,NegLabel,0.9802285714285713,0.16
+remoteclip,easy,1,20,NegLabel,0.9817928571428571,0.17
+remoteclip,easy,1,50,NegLabel,0.9832428571428571,0.155
+remoteclip,easy,1,140,NegLabel,0.9836357142857143,0.15
+remoteclip,easy,1,1,NegLabel + RS prompt,0.9146428571428571,0.43
+remoteclip,easy,1,2,NegLabel + RS prompt,0.9528857142857142,0.24
+remoteclip,easy,1,5,NegLabel + RS prompt,0.9795071428571428,0.11
+remoteclip,easy,1,10,NegLabel + RS prompt,0.9848571428571429,0.105
+remoteclip,easy,1,20,NegLabel + RS prompt,0.9875785714285714,0.11
+remoteclip,easy,1,50,NegLabel + RS prompt,0.9897285714285714,0.065
+remoteclip,easy,1,140,NegLabel + RS prompt,0.9903214285714286,0.1
+remoteclip,easy,2,1,NegLabel,0.8200142857142858,0.86
+remoteclip,easy,2,2,NegLabel,0.8808214285714285,0.76
+remoteclip,easy,2,5,NegLabel,0.9086428571428571,0.74
+remoteclip,easy,2,10,NegLabel,0.9141857142857144,0.55
+remoteclip,easy,2,20,NegLabel,0.9200714285714287,0.52
+remoteclip,easy,2,50,NegLabel,0.9204071428571429,0.455
+remoteclip,easy,2,140,NegLabel,0.9238571428571428,0.435
+remoteclip,easy,2,1,NegLabel + RS prompt,0.8186357142857142,0.83
+remoteclip,easy,2,2,NegLabel + RS prompt,0.8849642857142858,0.635
+remoteclip,easy,2,5,NegLabel + RS prompt,0.9146642857142857,0.585
+remoteclip,easy,2,10,NegLabel + RS prompt,0.9175857142857143,0.56
+remoteclip,easy,2,20,NegLabel + RS prompt,0.9230571428571428,0.515
+remoteclip,easy,2,50,NegLabel + RS prompt,0.9270714285714284,0.42
+remoteclip,easy,2,140,NegLabel + RS prompt,0.9318071428571427,0.4
+remoteclip,easy,3,1,NegLabel,0.8200642857142855,0.925
+remoteclip,easy,3,2,NegLabel,0.8729642857142857,0.79
+remoteclip,easy,3,5,NegLabel,0.901,0.695
+remoteclip,easy,3,10,NegLabel,0.9037285714285714,0.68
+remoteclip,easy,3,20,NegLabel,0.9084357142857141,0.685
+remoteclip,easy,3,50,NegLabel,0.9090571428571429,0.67
+remoteclip,easy,3,140,NegLabel,0.9142000000000001,0.665
+remoteclip,easy,3,1,NegLabel + RS prompt,0.8547928571428571,0.725
+remoteclip,easy,3,2,NegLabel + RS prompt,0.9052357142857144,0.55
+remoteclip,easy,3,5,NegLabel + RS prompt,0.9377928571428572,0.395
+remoteclip,easy,3,10,NegLabel + RS prompt,0.9435357142857143,0.405
+remoteclip,easy,3,20,NegLabel + RS prompt,0.9538357142857143,0.33
+remoteclip,easy,3,50,NegLabel + RS prompt,0.9605714285714285,0.23
+remoteclip,easy,3,140,NegLabel + RS prompt,0.9662,0.2
+remoteclip,easy,4,1,NegLabel,0.9337071428571427,0.32
+remoteclip,easy,4,2,NegLabel,0.9487285714285715,0.26
+remoteclip,easy,4,5,NegLabel,0.9693928571428572,0.225
+remoteclip,easy,4,10,NegLabel,0.9724642857142857,0.17
+remoteclip,easy,4,20,NegLabel,0.9757928571428571,0.15
+remoteclip,easy,4,50,NegLabel,0.9791,0.145
+remoteclip,easy,4,140,NegLabel,0.9790285714285714,0.16
+remoteclip,easy,4,1,NegLabel + RS prompt,0.9318428571428572,0.385
+remoteclip,easy,4,2,NegLabel + RS prompt,0.9502785714285715,0.25
+remoteclip,easy,4,5,NegLabel + RS prompt,0.9712714285714286,0.195
+remoteclip,easy,4,10,NegLabel + RS prompt,0.9747785714285714,0.185
+remoteclip,easy,4,20,NegLabel + RS prompt,0.978707142857143,0.16
+remoteclip,easy,4,50,NegLabel + RS prompt,0.98035,0.155
+remoteclip,easy,4,140,NegLabel + RS prompt,0.9797642857142858,0.18
+remoteclip,easy,5,1,NegLabel,0.9343,0.285
+remoteclip,easy,5,2,NegLabel,0.9598714285714286,0.225
+remoteclip,easy,5,5,NegLabel,0.9713571428571429,0.21
+remoteclip,easy,5,10,NegLabel,0.9723714285714286,0.165
+remoteclip,easy,5,20,NegLabel,0.9762428571428572,0.165
+remoteclip,easy,5,50,NegLabel,0.9775857142857143,0.175
+remoteclip,easy,5,140,NegLabel,0.9786642857142858,0.18
+remoteclip,easy,5,1,NegLabel + RS prompt,0.9266214285714286,0.27
+remoteclip,easy,5,2,NegLabel + RS prompt,0.95515,0.215
+remoteclip,easy,5,5,NegLabel + RS prompt,0.9730714285714287,0.145
+remoteclip,easy,5,10,NegLabel + RS prompt,0.9735142857142857,0.135
+remoteclip,easy,5,20,NegLabel + RS prompt,0.9769428571428572,0.15
+remoteclip,easy,5,50,NegLabel + RS prompt,0.9776285714285714,0.125
+remoteclip,easy,5,140,NegLabel + RS prompt,0.9797857142857143,0.105
+remoteclip,easy,6,1,NegLabel,0.9224642857142857,0.49
+remoteclip,easy,6,2,NegLabel,0.957707142857143,0.215
+remoteclip,easy,6,5,NegLabel,0.9820142857142857,0.1
+remoteclip,easy,6,10,NegLabel,0.9870714285714286,0.085
+remoteclip,easy,6,20,NegLabel,0.98845,0.1
+remoteclip,easy,6,50,NegLabel,0.99065,0.1
+remoteclip,easy,6,140,NegLabel,0.9904928571428572,0.1
+remoteclip,easy,6,1,NegLabel + RS prompt,0.9160285714285715,0.43
+remoteclip,easy,6,2,NegLabel + RS prompt,0.9584999999999999,0.18
+remoteclip,easy,6,5,NegLabel + RS prompt,0.9823285714285714,0.065
+remoteclip,easy,6,10,NegLabel + RS prompt,0.9875499999999999,0.075
+remoteclip,easy,6,20,NegLabel + RS prompt,0.9905071428571429,0.085
+remoteclip,easy,6,50,NegLabel + RS prompt,0.9929214285714286,0.06
+remoteclip,easy,6,140,NegLabel + RS prompt,0.9933500000000001,0.09
+remoteclip,easy,7,1,NegLabel,0.8162499999999998,0.9
+remoteclip,easy,7,2,NegLabel,0.8679285714285715,0.785
+remoteclip,easy,7,5,NegLabel,0.9003214285714286,0.74
+remoteclip,easy,7,10,NegLabel,0.9054285714285715,0.58
+remoteclip,easy,7,20,NegLabel,0.9117,0.535
+remoteclip,easy,7,50,NegLabel,0.9126214285714286,0.5
+remoteclip,easy,7,140,NegLabel,0.9138285714285714,0.49
+remoteclip,easy,7,1,NegLabel + RS prompt,0.81345,0.83
+remoteclip,easy,7,2,NegLabel + RS prompt,0.8713428571428572,0.635
+remoteclip,easy,7,5,NegLabel + RS prompt,0.9085571428571428,0.595
+remoteclip,easy,7,10,NegLabel + RS prompt,0.9115428571428571,0.58
+remoteclip,easy,7,20,NegLabel + RS prompt,0.9174071428571429,0.53
+remoteclip,easy,7,50,NegLabel + RS prompt,0.9225928571428571,0.42
+remoteclip,easy,7,140,NegLabel + RS prompt,0.9257642857142857,0.4
+remoteclip,easy,8,1,NegLabel,0.9323714285714286,0.365
+remoteclip,easy,8,2,NegLabel,0.9632000000000001,0.265
+remoteclip,easy,8,5,NegLabel,0.9760214285714286,0.22
+remoteclip,easy,8,10,NegLabel,0.9793428571428572,0.15
+remoteclip,easy,8,20,NegLabel,0.9823500000000001,0.12
+remoteclip,easy,8,50,NegLabel,0.9857571428571428,0.055
+remoteclip,easy,8,140,NegLabel,0.9870714285714286,0.05
+remoteclip,easy,8,1,NegLabel + RS prompt,0.9299499999999999,0.425
+remoteclip,easy,8,2,NegLabel + RS prompt,0.9652071428571428,0.25
+remoteclip,easy,8,5,NegLabel + RS prompt,0.9798499999999999,0.155
+remoteclip,easy,8,10,NegLabel + RS prompt,0.9812571428571428,0.16
+remoteclip,easy,8,20,NegLabel + RS prompt,0.9861785714285715,0.1
+remoteclip,easy,8,50,NegLabel + RS prompt,0.9909571428571429,0.095
+remoteclip,easy,8,140,NegLabel + RS prompt,0.9912428571428571,0.1
+remoteclip,easy,9,1,NegLabel,0.9231214285714285,0.48
+remoteclip,easy,9,2,NegLabel,0.9663571428571429,0.205
+remoteclip,easy,9,5,NegLabel,0.9862785714285713,0.085
+remoteclip,easy,9,10,NegLabel,0.9917714285714285,0.06
+remoteclip,easy,9,20,NegLabel,0.9924785714285713,0.065
+remoteclip,easy,9,50,NegLabel,0.9932571428571428,0.085
+remoteclip,easy,9,140,NegLabel,0.9940357142857144,0.075
+remoteclip,easy,9,1,NegLabel + RS prompt,0.9195500000000001,0.435
+remoteclip,easy,9,2,NegLabel + RS prompt,0.9714857142857143,0.175
+remoteclip,easy,9,5,NegLabel + RS prompt,0.9878285714285715,0.045
+remoteclip,easy,9,10,NegLabel + RS prompt,0.9930571428571429,0.045
+remoteclip,easy,9,20,NegLabel + RS prompt,0.9944571428571429,0.05
+remoteclip,easy,9,50,NegLabel + RS prompt,0.9954642857142857,0.035
+remoteclip,easy,9,140,NegLabel + RS prompt,0.9961571428571429,0.025
+remoteclip,easy,10,1,NegLabel,0.9832214285714286,0.03
+remoteclip,easy,10,2,NegLabel,0.9936642857142857,0.025
+remoteclip,easy,10,5,NegLabel,0.9991928571428572,0.0
+remoteclip,easy,10,10,NegLabel,0.9993785714285714,0.005
+remoteclip,easy,10,20,NegLabel,0.9998928571428571,0.0
+remoteclip,easy,10,50,NegLabel,1.0,0.0
+remoteclip,easy,10,140,NegLabel,1.0,0.0
+remoteclip,easy,10,1,NegLabel + RS prompt,0.9799142857142856,0.075
+remoteclip,easy,10,2,NegLabel + RS prompt,0.9931928571428571,0.025
+remoteclip,easy,10,5,NegLabel + RS prompt,0.9990071428571428,0.0
+remoteclip,easy,10,10,NegLabel + RS prompt,0.9990928571428571,0.005
+remoteclip,easy,10,20,NegLabel + RS prompt,0.9999428571428571,0.0
+remoteclip,easy,10,50,NegLabel + RS prompt,1.0,0.0
+remoteclip,easy,10,140,NegLabel + RS prompt,1.0,0.0
+remoteclip,easy,11,1,NegLabel,0.8252642857142858,0.835
+remoteclip,easy,11,2,NegLabel,0.8684,0.705
+remoteclip,easy,11,5,NegLabel,0.9037928571428573,0.695
+remoteclip,easy,11,10,NegLabel,0.9090214285714286,0.59
+remoteclip,easy,11,20,NegLabel,0.9135285714285715,0.56
+remoteclip,easy,11,50,NegLabel,0.9154571428571427,0.545
+remoteclip,easy,11,140,NegLabel,0.9172571428571428,0.55
+remoteclip,easy,11,1,NegLabel + RS prompt,0.8308071428571429,0.8
+remoteclip,easy,11,2,NegLabel + RS prompt,0.8822285714285715,0.59
+remoteclip,easy,11,5,NegLabel + RS prompt,0.9174642857142856,0.55
+remoteclip,easy,11,10,NegLabel + RS prompt,0.9237642857142857,0.52
+remoteclip,easy,11,20,NegLabel + RS prompt,0.9288928571428572,0.52
+remoteclip,easy,11,50,NegLabel + RS prompt,0.9316428571428571,0.48
+remoteclip,easy,11,140,NegLabel + RS prompt,0.9341357142857144,0.49
+remoteclip,easy,12,1,NegLabel,0.9109071428571429,0.445
+remoteclip,easy,12,2,NegLabel,0.9400571428571428,0.365
+remoteclip,easy,12,5,NegLabel,0.9608214285714286,0.29
+remoteclip,easy,12,10,NegLabel,0.9631142857142857,0.25
+remoteclip,easy,12,20,NegLabel,0.9670142857142856,0.22
+remoteclip,easy,12,50,NegLabel,0.9704214285714284,0.175
+remoteclip,easy,12,140,NegLabel,0.9711928571428572,0.15
+remoteclip,easy,12,1,NegLabel + RS prompt,0.9074000000000001,0.46
+remoteclip,easy,12,2,NegLabel + RS prompt,0.9397071428571429,0.33
+remoteclip,easy,12,5,NegLabel + RS prompt,0.9645285714285714,0.235
+remoteclip,easy,12,10,NegLabel + RS prompt,0.96495,0.245
+remoteclip,easy,12,20,NegLabel + RS prompt,0.9709785714285714,0.2
+remoteclip,easy,12,50,NegLabel + RS prompt,0.9758285714285713,0.195
+remoteclip,easy,12,140,NegLabel + RS prompt,0.9762285714285714,0.2
+remoteclip,hard,0,1,NegLabel,0.7749571428571429,0.855
+remoteclip,hard,0,2,NegLabel,0.8169,0.76
+remoteclip,hard,0,5,NegLabel,0.8379357142857142,0.695
+remoteclip,hard,0,10,NegLabel,0.8484714285714285,0.65
+remoteclip,hard,0,20,NegLabel,0.8515785714285715,0.645
+remoteclip,hard,0,50,NegLabel,0.8507285714285714,0.665
+remoteclip,hard,0,140,NegLabel,0.8544214285714287,0.65
+remoteclip,hard,0,1,NegLabel + RS prompt,0.7916428571428572,0.775
+remoteclip,hard,0,2,NegLabel + RS prompt,0.8474928571428572,0.655
+remoteclip,hard,0,5,NegLabel + RS prompt,0.8674214285714286,0.56
+remoteclip,hard,0,10,NegLabel + RS prompt,0.8801142857142856,0.52
+remoteclip,hard,0,20,NegLabel + RS prompt,0.8848071428571429,0.52
+remoteclip,hard,0,50,NegLabel + RS prompt,0.8886428571428572,0.5
+remoteclip,hard,0,140,NegLabel + RS prompt,0.8899642857142858,0.49
+remoteclip,hard,1,1,NegLabel,0.8390714285714285,0.7
+remoteclip,hard,1,2,NegLabel,0.8814285714285715,0.625
+remoteclip,hard,1,5,NegLabel,0.90435,0.63
+remoteclip,hard,1,10,NegLabel,0.9118642857142858,0.66
+remoteclip,hard,1,20,NegLabel,0.91395,0.66
+remoteclip,hard,1,50,NegLabel,0.9140714285714285,0.7
+remoteclip,hard,1,140,NegLabel,0.9154571428571427,0.7
+remoteclip,hard,1,1,NegLabel + RS prompt,0.8365,0.625
+remoteclip,hard,1,2,NegLabel + RS prompt,0.8703571428571429,0.56
+remoteclip,hard,1,5,NegLabel + RS prompt,0.89905,0.525
+remoteclip,hard,1,10,NegLabel + RS prompt,0.9016071428571428,0.57
+remoteclip,hard,1,20,NegLabel + RS prompt,0.9006785714285714,0.605
+remoteclip,hard,1,50,NegLabel + RS prompt,0.9003714285714285,0.625
+remoteclip,hard,1,140,NegLabel + RS prompt,0.9023214285714286,0.65
+remoteclip,hard,2,1,NegLabel,0.8176928571428572,0.745
+remoteclip,hard,2,2,NegLabel,0.8482928571428572,0.715
+remoteclip,hard,2,5,NegLabel,0.8692357142857143,0.68
+remoteclip,hard,2,10,NegLabel,0.8725,0.72
+remoteclip,hard,2,20,NegLabel,0.8748428571428571,0.7
+remoteclip,hard,2,50,NegLabel,0.8740714285714287,0.76
+remoteclip,hard,2,140,NegLabel,0.8786785714285714,0.735
+remoteclip,hard,2,1,NegLabel + RS prompt,0.8330428571428571,0.675
+remoteclip,hard,2,2,NegLabel + RS prompt,0.8618285714285714,0.575
+remoteclip,hard,2,5,NegLabel + RS prompt,0.8846,0.47
+remoteclip,hard,2,10,NegLabel + RS prompt,0.8878785714285714,0.575
+remoteclip,hard,2,20,NegLabel + RS prompt,0.8927928571428572,0.515
+remoteclip,hard,2,50,NegLabel + RS prompt,0.8937642857142858,0.55
+remoteclip,hard,2,140,NegLabel + RS prompt,0.8986571428571429,0.54
+remoteclip,hard,3,1,NegLabel,0.7368785714285715,0.805
+remoteclip,hard,3,2,NegLabel,0.7983571428571428,0.765
+remoteclip,hard,3,5,NegLabel,0.8033214285714286,0.755
+remoteclip,hard,3,10,NegLabel,0.8127500000000001,0.76
+remoteclip,hard,3,20,NegLabel,0.81435,0.76
+remoteclip,hard,3,50,NegLabel,0.8159142857142858,0.795
+remoteclip,hard,3,140,NegLabel,0.81655,0.8
+remoteclip,hard,3,1,NegLabel + RS prompt,0.7515428571428572,0.77
+remoteclip,hard,3,2,NegLabel + RS prompt,0.8208214285714286,0.69
+remoteclip,hard,3,5,NegLabel + RS prompt,0.8310214285714286,0.65
+remoteclip,hard,3,10,NegLabel + RS prompt,0.8454642857142858,0.665
+remoteclip,hard,3,20,NegLabel + RS prompt,0.8508785714285714,0.675
+remoteclip,hard,3,50,NegLabel + RS prompt,0.8564071428571428,0.675
+remoteclip,hard,3,140,NegLabel + RS prompt,0.8552571428571428,0.685
+remoteclip,hard,4,1,NegLabel,0.843207142857143,0.71
+remoteclip,hard,4,2,NegLabel,0.8650214285714285,0.655
+remoteclip,hard,4,5,NegLabel,0.8984714285714286,0.645
+remoteclip,hard,4,10,NegLabel,0.905457142857143,0.585
+remoteclip,hard,4,20,NegLabel,0.9129928571428572,0.585
+remoteclip,hard,4,50,NegLabel,0.9166571428571428,0.615
+remoteclip,hard,4,140,NegLabel,0.9207285714285715,0.61
+remoteclip,hard,4,1,NegLabel + RS prompt,0.8550499999999999,0.69
+remoteclip,hard,4,2,NegLabel + RS prompt,0.8886499999999999,0.62
+remoteclip,hard,4,5,NegLabel + RS prompt,0.9210785714285714,0.5
+remoteclip,hard,4,10,NegLabel + RS prompt,0.9284428571428572,0.485
+remoteclip,hard,4,20,NegLabel + RS prompt,0.9349142857142858,0.43
+remoteclip,hard,4,50,NegLabel + RS prompt,0.9347214285714285,0.54
+remoteclip,hard,4,140,NegLabel + RS prompt,0.9394642857142856,0.52
+remoteclip,hard,5,1,NegLabel,0.8026999999999999,0.83
+remoteclip,hard,5,2,NegLabel,0.83775,0.63
+remoteclip,hard,5,5,NegLabel,0.8634857142857143,0.74
+remoteclip,hard,5,10,NegLabel,0.8784428571428571,0.62
+remoteclip,hard,5,20,NegLabel,0.8806357142857144,0.615
+remoteclip,hard,5,50,NegLabel,0.8849285714285715,0.55
+remoteclip,hard,5,140,NegLabel,0.8875642857142858,0.5
+remoteclip,hard,5,1,NegLabel + RS prompt,0.7904642857142857,0.7
+remoteclip,hard,5,2,NegLabel + RS prompt,0.8366142857142856,0.57
+remoteclip,hard,5,5,NegLabel + RS prompt,0.8622142857142856,0.535
+remoteclip,hard,5,10,NegLabel + RS prompt,0.8804785714285716,0.52
+remoteclip,hard,5,20,NegLabel + RS prompt,0.8799142857142856,0.48
+remoteclip,hard,5,50,NegLabel + RS prompt,0.8861,0.54
+remoteclip,hard,5,140,NegLabel + RS prompt,0.8862714285714286,0.55
+remoteclip,hard,6,1,NegLabel,0.7294214285714287,0.875
+remoteclip,hard,6,2,NegLabel,0.7684214285714287,0.82
+remoteclip,hard,6,5,NegLabel,0.7939142857142857,0.77
+remoteclip,hard,6,10,NegLabel,0.8057214285714286,0.77
+remoteclip,hard,6,20,NegLabel,0.8077142857142856,0.74
+remoteclip,hard,6,50,NegLabel,0.8141857142857143,0.715
+remoteclip,hard,6,140,NegLabel,0.8091714285714287,0.7
+remoteclip,hard,6,1,NegLabel + RS prompt,0.7367428571428571,0.84
+remoteclip,hard,6,2,NegLabel + RS prompt,0.7930357142857143,0.805
+remoteclip,hard,6,5,NegLabel + RS prompt,0.8122428571428573,0.73
+remoteclip,hard,6,10,NegLabel + RS prompt,0.8211999999999999,0.735
+remoteclip,hard,6,20,NegLabel + RS prompt,0.8225857142857143,0.725
+remoteclip,hard,6,50,NegLabel + RS prompt,0.8273071428571428,0.71
+remoteclip,hard,6,140,NegLabel + RS prompt,0.8267142857142856,0.7
+remoteclip,hard,7,1,NegLabel,0.77345,0.91
+remoteclip,hard,7,2,NegLabel,0.8003571428571429,0.77
+remoteclip,hard,7,5,NegLabel,0.8225571428571429,0.81
+remoteclip,hard,7,10,NegLabel,0.8486285714285714,0.785
+remoteclip,hard,7,20,NegLabel,0.8461428571428572,0.81
+remoteclip,hard,7,50,NegLabel,0.8521357142857142,0.91
+remoteclip,hard,7,140,NegLabel,0.8508357142857144,0.87
+remoteclip,hard,7,1,NegLabel + RS prompt,0.7873071428571429,0.815
+remoteclip,hard,7,2,NegLabel + RS prompt,0.82615,0.67
+remoteclip,hard,7,5,NegLabel + RS prompt,0.8545642857142858,0.665
+remoteclip,hard,7,10,NegLabel + RS prompt,0.8760999999999999,0.66
+remoteclip,hard,7,20,NegLabel + RS prompt,0.8721285714285714,0.665
+remoteclip,hard,7,50,NegLabel + RS prompt,0.8794928571428573,0.7
+remoteclip,hard,7,140,NegLabel + RS prompt,0.8755428571428571,0.685
+remoteclip,hard,8,1,NegLabel,0.7231571428571428,0.945
+remoteclip,hard,8,2,NegLabel,0.7584357142857143,0.89
+remoteclip,hard,8,5,NegLabel,0.7778785714285714,0.875
+remoteclip,hard,8,10,NegLabel,0.7952071428571428,0.915
+remoteclip,hard,8,20,NegLabel,0.7949857142857144,0.87
+remoteclip,hard,8,50,NegLabel,0.7957857142857143,0.93
+remoteclip,hard,8,140,NegLabel,0.79605,0.895
+remoteclip,hard,8,1,NegLabel + RS prompt,0.7519571428571428,0.895
+remoteclip,hard,8,2,NegLabel + RS prompt,0.7976857142857142,0.8
+remoteclip,hard,8,5,NegLabel + RS prompt,0.8234571428571429,0.78
+remoteclip,hard,8,10,NegLabel + RS prompt,0.83875,0.755
+remoteclip,hard,8,20,NegLabel + RS prompt,0.8419142857142858,0.775
+remoteclip,hard,8,50,NegLabel + RS prompt,0.8438714285714286,0.79
+remoteclip,hard,8,140,NegLabel + RS prompt,0.8470857142857144,0.715
+remoteclip,hard,9,1,NegLabel,0.7625357142857143,0.76
+remoteclip,hard,9,2,NegLabel,0.7868071428571428,0.715
+remoteclip,hard,9,5,NegLabel,0.7960285714285715,0.725
+remoteclip,hard,9,10,NegLabel,0.80005,0.71
+remoteclip,hard,9,20,NegLabel,0.8088285714285715,0.68
+remoteclip,hard,9,50,NegLabel,0.8135214285714285,0.67
+remoteclip,hard,9,140,NegLabel,0.8169071428571428,0.605
+remoteclip,hard,9,1,NegLabel + RS prompt,0.7805071428571428,0.755
+remoteclip,hard,9,2,NegLabel + RS prompt,0.8254642857142857,0.65
+remoteclip,hard,9,5,NegLabel + RS prompt,0.8321714285714285,0.625
+remoteclip,hard,9,10,NegLabel + RS prompt,0.8443500000000002,0.615
+remoteclip,hard,9,20,NegLabel + RS prompt,0.8511785714285716,0.6
+remoteclip,hard,9,50,NegLabel + RS prompt,0.8590142857142857,0.6
+remoteclip,hard,9,140,NegLabel + RS prompt,0.8618857142857144,0.6
+remoteclip,hard,10,1,NegLabel,0.7819928571428572,0.7
+remoteclip,hard,10,2,NegLabel,0.8137214285714286,0.69
+remoteclip,hard,10,5,NegLabel,0.8313142857142858,0.64
+remoteclip,hard,10,10,NegLabel,0.8352642857142858,0.675
+remoteclip,hard,10,20,NegLabel,0.8364785714285714,0.645
+remoteclip,hard,10,50,NegLabel,0.8358642857142857,0.755
+remoteclip,hard,10,140,NegLabel,0.84155,0.795
+remoteclip,hard,10,1,NegLabel + RS prompt,0.7749642857142858,0.68
+remoteclip,hard,10,2,NegLabel + RS prompt,0.8053428571428572,0.61
+remoteclip,hard,10,5,NegLabel + RS prompt,0.8252785714285714,0.55
+remoteclip,hard,10,10,NegLabel + RS prompt,0.8257,0.6
+remoteclip,hard,10,20,NegLabel + RS prompt,0.82495,0.575
+remoteclip,hard,10,50,NegLabel + RS prompt,0.8252142857142857,0.565
+remoteclip,hard,10,140,NegLabel + RS prompt,0.8309071428571428,0.55
+remoteclip,hard,11,1,NegLabel,0.7978642857142858,0.875
+remoteclip,hard,11,2,NegLabel,0.8165785714285715,0.765
+remoteclip,hard,11,5,NegLabel,0.8494785714285715,0.62
+remoteclip,hard,11,10,NegLabel,0.8609285714285714,0.67
+remoteclip,hard,11,20,NegLabel,0.8576285714285714,0.79
+remoteclip,hard,11,50,NegLabel,0.8557,0.79
+remoteclip,hard,11,140,NegLabel,0.8579000000000001,0.795
+remoteclip,hard,11,1,NegLabel + RS prompt,0.7750642857142857,0.845
+remoteclip,hard,11,2,NegLabel + RS prompt,0.8002642857142858,0.725
+remoteclip,hard,11,5,NegLabel + RS prompt,0.8334785714285715,0.6
+remoteclip,hard,11,10,NegLabel + RS prompt,0.8467285714285715,0.615
+remoteclip,hard,11,20,NegLabel + RS prompt,0.8447285714285714,0.625
+remoteclip,hard,11,50,NegLabel + RS prompt,0.8455214285714285,0.625
+remoteclip,hard,11,140,NegLabel + RS prompt,0.8502714285714286,0.6
+remoteclip,hard,12,1,NegLabel,0.8176142857142856,0.835
+remoteclip,hard,12,2,NegLabel,0.8440785714285713,0.665
+remoteclip,hard,12,5,NegLabel,0.8719285714285714,0.55
+remoteclip,hard,12,10,NegLabel,0.8722571428571427,0.54
+remoteclip,hard,12,20,NegLabel,0.87455,0.535
+remoteclip,hard,12,50,NegLabel,0.8739142857142859,0.595
+remoteclip,hard,12,140,NegLabel,0.8833357142857143,0.58
+remoteclip,hard,12,1,NegLabel + RS prompt,0.8274928571428573,0.805
+remoteclip,hard,12,2,NegLabel + RS prompt,0.8486428571428571,0.61
+remoteclip,hard,12,5,NegLabel + RS prompt,0.8755071428571428,0.48
+remoteclip,hard,12,10,NegLabel + RS prompt,0.8826214285714286,0.46
+remoteclip,hard,12,20,NegLabel + RS prompt,0.8863357142857144,0.405
+remoteclip,hard,12,50,NegLabel + RS prompt,0.8865142857142858,0.46
+remoteclip,hard,12,140,NegLabel + RS prompt,0.8902857142857142,0.475

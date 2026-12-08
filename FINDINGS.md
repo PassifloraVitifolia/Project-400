@@ -26,6 +26,8 @@ One entry per finding: what we observed, the evidence (notebook + numbers), and 
 - **Meaning:** A single accuracy number hides class-level differences. The benchmark reports per-class results.
 
 ## B0 — Naive baseline (CLIP / RemoteCLIP + mean embedding + MSP)
+> **Status (8 Dec): exploratory.** All numbers in this section come from the test split, which was used for exploration and selection (P5). They are being re-run on the development split (train) and confirmed on val; claims will be updated from those runs.
+
 Setting for all entries: RESISC45 test split, 18-template prompts, 10 of 45 classes unknown (5 hard + 5 easy splits from the Million-AID hierarchy, `data/splits/resisc45_openset.csv`), pure ground-truth clusters (20 per class and size, `data/splits/resisc45_clusters.csv`). Numbers are means over 13 hard + 13 easy seeds, n = 1, 2, 5, 10, 20, 50, 140 (updated 8 Dec; the first 5-seed run gave the same conclusions with slightly better numbers). Notebook: `B0_setup`.
 
 ### F4. Hard splits are clearly harder than easy splits
@@ -62,10 +64,11 @@ Setting for all entries: RESISC45 test split, 18-template prompts, 10 of 45 clas
 - **Sanity check:** with all 45 names in the vocabulary most unknown classes get their own name (accuracy 1.0 for most classes), so the mix-ups are model behaviour, not a label bug. Exceptions match F3 (CLIP: medium residential, terrace, chaparral ≈ 0).
 - **Meaning:** "Easy" means no land-use sibling remains, not that no look-alike remains. Easy splits are easier (F4) but not trivially easy. A split rule based on visual similarity would be a useful cross-check.
 
-### F9. For CLIP, MSP separates known from unknown better than max cosine
+### F9. Mean scores suggested MSP > max cosine for CLIP; AUROC shows the opposite (corrected 8 Dec)
 - **Observation:** Unknown clusters lose much MSP but little max cosine (CLIP easy: MSP 0.639 → 0.268, max cosine 0.363 → 0.329). All CLIP image–text cosines lie in a narrow band (about 0.30–0.37). RemoteCLIP shows a larger max cosine gap (0.348 → 0.309) and keeps a high MSP on unknown clusters (0.493).
-- **Evidence:** `B0_setup` 4.2 table, n = 10.
-- **Meaning:** Our hypothesis that "MSP hides an absolute drop in similarity" does not hold for CLIP: the absolute similarity barely moves, and the useful signal is the relative gap that softmax amplifies. For RemoteCLIP max cosine may work better. The choice of score is tested in B2.
+- **Correction:** we first read the larger drop of the mean MSP as "MSP separates better". This compares means on different scales and ignores the spread. On RESISC45 train, AUROC shows max cosine significantly better than MSP in every panel except CLIP hard (`B2_scores` 2.2), see P6.
+- **Evidence:** `B0_setup` 4.2 table, n = 10 (means); `B2_scores` 2.2 (AUROC).
+- **Meaning:** the useful signal is not decided by how much a mean moves. Score choice is decided in B2 by AUROC/FPR95.
 
 ### F10. Some class names act as "attractors" for unknown clusters
 - **Observation:** A few known names collect unknown clusters from many unrelated classes. RemoteCLIP: `terrace` is the top name for mountain (easy: 0.80 of its clusters, MSP 0.77), snowberg, thermal power station, desert, lake, dense residential, storage tank, palace, industrial area, church, chaparral and airplane. CLIP: `terrace` (palace, stadium, church), `parking lot` and `mobile home park` play the same role. RemoteCLIP itself names terrace clusters correctly only 5% of the time (n = 10, all 45 names).
@@ -74,12 +77,15 @@ Setting for all entries: RESISC45 test split, 18-template prompts, 10 of 45 clas
 - **Meaning:** Besides sibling mix-ups (F7), a second failure type exists: names whose text embedding lies close to many images (known in retrieval as hubness). A per-name correction of the score could help; to be examined in B2.
 
 ## B1 — Combining a cluster's images
+> **Status (8 Dec): exploratory.** All numbers in this section come from the test split, which was used for exploration and selection (P5). They are being re-run on the development split (train) and confirmed on val; claims will be updated from those runs.
+
 Setting: as B0; rules R1–R8 (`ROADMAP.md`), competitor = gated cluster voting (AnimalCLEF 2026). AUROC per split; comparisons are paired over the 13 splits (Wilcoxon signed-rank, Holm correction within each model × setting × n). Notebook: `B1_aggregation`; numbers in `results/b1_metrics.csv`, `results/b1_competitor.csv`.
 
 ### F11. Averaging per-image scores beats the mean embedding (B0)
 - **Observation:** R4 (mean of image entropies) is significantly better than R8 (B0) on CLIP easy, RemoteCLIP easy and RemoteCLIP hard at every n ≥ 2. At n = 10: AUROC 0.957 vs. 0.908 (CLIP easy, 12/13 splits), 0.922 vs. 0.860 (RemoteCLIP easy, 13/13), 0.861 vs. 0.822 (RemoteCLIP hard, 13/13). FPR95 drops from 0.435 to 0.308, 0.552 to 0.316 and 0.666 to 0.521.
 - **Evidence:** `B1_aggregation` 4.1, 4.2.
 - **Meaning:** a training-free change of the combination rule removes about a third of the falsely accepted unknown clusters on these settings.
+- **Limitation:** entropy carries no class identity: H(0.9, 0.05, 0.05) = H(0.05, 0.9, 0.05). R4 only measures how confident each image is, not whether the images agree on one class. This is fine here because our clusters are pure (built from ground truth). With real clustering, a mixed cluster whose images are confident about different classes would still get a high R4 score; naming (argmax p̄) and an agreement check would then be needed.
 
 ### F12. Both the aggregation and the score type matter (2 × 2 design)
 - **Observation:** with the score fixed, averaging per-image scores beats scoring the mean distribution (R1 − R2, R4 − R3: +0.015 to +0.039 at n = 10, significant on easy splits; the gap grows with n). With the aggregation fixed, entropy beats MSP (R4 − R1, R3 − R2: +0.024 to +0.045, significant on easy splits and RemoteCLIP hard; largest at small n).
@@ -101,6 +107,22 @@ Setting: as B0; rules R1–R8 (`ROADMAP.md`), competitor = gated cluster voting 
 - **Evidence:** `B1_aggregation` 4.4, 4.2.
 - **Meaning:** aggregation is not the bottleneck for near-OOD with CLIP; the sibling problem must be addressed by the score (B2).
 
+## B2 — Image scores
+> **Status (8 Dec): development split (train), not yet confirmed on val.** Numbers below are from train (420 images per class, 13 + 13 splits). A claim counts only after it also holds on val.
+
+Notebook: `B2_scores`; numbers in `results/b2_*_train.csv`.
+
+### F16. NegLabel's score is set by the scene type, not by known vs. unknown (CLIP)
+- **Observation:** NegLabel (Jiang et al., ICLR 2024; WordNet negatives, paper settings) is significantly worse than MSP on CLIP (n = 10 AUROC: easy 0.851 vs. 0.936, hard 0.610 vs. 0.793) and its AUROC barely grows with n. On RemoteCLIP it beats MSP on easy (0.958 vs. 0.887, significant) and ties on hard. The RS prompt ("a satellite photo of <label>.", own variant) is significantly better than "The nice <label>." in all 4 panels (+0.007 to +0.075). Max cosine + CSLS beats NegLabel in 3 of 4 panels and ties on RemoteCLIP easy.
+- **Diagnosis (CLIP hard):** 65% of image scores are above 0.9 or below 0.1 (MSP: 13%); 62% of the score variance lies between classes (MSP: 43%). Giving every image its class mean (the limit of averaging) raises AUROC only from 0.600 to 0.612 (MSP: 0.700 to 0.810). Man-made scenes score about 0.97 even when unknown (overpass, courts, parking lot); natural scenes score low even when known (island, desert, forest, beach).
+- **Evidence:** `B2_scores` 4.2a, 4.2b, 4.2c.
+- **Meaning:** on CLIP the score mostly says which kind of scene an image shows, so its errors are per class and averaging over a cluster cannot fix them. Our unconfirmed explanation: WordNet holds many nature words, so natural scenes lie close to some negatives. Negative-label methods need a check of what the negatives cover before use on RS data.
+
+### F17. On CLIP hard the limit is the level of each name, not sibling confusion (H4 mostly rejected)
+- **Observation:** CLIP hard, n = 10, 13 splits. Unknown clusters are compared with the known clusters that get the same name. With max cosine, AUROC within each name (0.829) equals AUROC over all clusters (0.823; difference +0.005, 8/13, not significant). Within a name, unknown clusters mostly score below the real members (mobile home park, circular farmland, overpass: no overlap). But names sit at different levels: unknown clusters named mobile home park (median ≈ 0.327) score above real wetland clusters (≈ 0.323), so one global threshold fails. Freeway is the exception: unknown clusters score above real freeway clusters. Max cosine + CSLS raises AUROC over all clusters (0.865) but not within a name (0.822; −0.043, 2/13, p = 0.011).
+- **Evidence:** `B2_scores` 5.
+- **Meaning:** H4 (unknown images are genuinely closer to the sibling name) holds only for single names such as freeway. The main limit is calibration across names; CSLS helps by aligning name levels, not by separating within a name. For C: per-name thresholds or normalisation (links to per-class calibration, e.g. GLA, Frolic).
+
 ## Protocol
 
 ### P1. Classification splits are under-reported
@@ -121,3 +143,12 @@ Setting: as B0; rules R1–R8 (`ROADMAP.md`), competitor = gated cluster voting 
 - **Observation:** each class has 140 test images; for n ≥ 50 its 20 clusters overlap strongly, and n = 140 gives one cluster per class (45 clusters per split).
 - **Evidence:** `B0_setup` 3.1.
 - **Meaning:** results at n ≥ 50 are less independent; main conclusions are read at n = 5–20. Using the train split for evaluation (zero-shot, nothing is trained) would allow more independent clusters; kept as an option.
+
+### P5. Selection was done on the test split (protocol error, corrected 8 Dec)
+- **Observation:** B0, B1 and the first part of B2 used the 140-image test split for everything: exploring, comparing and choosing (best combination rule R4, best score max cosine, CSLS). Train and val were never used. Choosing the best of many options on the same data that reports the result makes the result look better than it is; the Holm correction only covers the tests inside one panel, not all the options we tried. The prompt set (18 templates) was also chosen on test in `1a_01`, but to reproduce the paper, not to optimise rejection.
+- **Fix:** train (420 images per class) = development set for all exploration and choices; val (140 per class) = used once per B step to confirm the frozen claims; test = locked until the final evaluation. Nothing is trained (zero-shot), so using train for analysis is allowed. The test-split results are kept as `*_test` files and are reported only as exploratory.
+- **Meaning:** B0–B2 are re-run on train; a claim counts only if it also holds on val. Larger clusters overlap much less on train (fixes most of P4).
+
+### P6. Compare scores by AUROC, not by their means
+- **Observation:** F9 compared the drop of mean MSP and mean max cosine between known and unknown clusters and drew the wrong conclusion; AUROC reversed it.
+- **Meaning:** scores live on different scales and have different spreads; only threshold-free separation metrics (AUROC, FPR95) are compared across scores.
